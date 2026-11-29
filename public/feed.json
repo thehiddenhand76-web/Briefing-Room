@@ -1,5 +1,13 @@
 [
   {
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "image": "",
+    "published": "2026-11-29T22:00:18.141827+00:00"
+  },
+  {
     "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -950,13 +958,5 @@
     "link": "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/ff5cb9a14368e0ec679deae2d9127d7d94dd804e-5700x3800.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-11-26T06:30:14.919093+00:00"
-  },
-  {
-    "title": "Europe’s only spot bitcoin ETF starts trading in Switzerland, BIT says",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1473813395.jpg",
-    "published": "2026-11-26T06:30:17.084058+00:00"
   }
 ]
