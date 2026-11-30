@@ -1,5 +1,53 @@
 [
   {
+    "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/9a84fbe2cba145481ac893c3d6eae7fd48a0165c-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-11-30T17:30:18.887665+00:00"
+  },
+  {
+    "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PKP8SQPG7Q6NT6635FGQQ6/big-wave-bitcoin-ethereum-market-fall-1-960x640.webp",
+    "published": "2026-11-30T17:30:21.161985+00:00"
+  },
+  {
+    "title": "JUST IN: How copper cables became a multibillion-dollar battleground for the future of AI",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-47434039",
+    "published": "2026-11-30T17:30:23.562906+00:00"
+  },
+  {
+    "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-42642456",
+    "published": "2026-11-30T17:30:25.566377+00:00"
+  },
+  {
+    "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
+    "category": "STOCKS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
+    "image": "",
+    "published": "2026-11-30T17:30:28.746083+00:00"
+  },
+  {
+    "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
+    "image": "",
+    "published": "2026-11-30T17:30:30.893775+00:00"
+  },
+  {
     "title": "Trump-backed World Liberty owed $100 million to a pool where it held 54% of deposits",
     "category": "POLITICS",
     "source": "COINDESK.COM",
@@ -910,53 +958,5 @@
     "link": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/bfd80702a660a5deef3d056a315228038910dde5-1405x790.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-11-27T10:30:14.411776+00:00"
-  },
-  {
-    "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/ethereum-decrypt-style-06-gID_7.jpg",
-    "published": "2026-11-27T10:30:16.661776+00:00"
-  },
-  {
-    "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/b914ea4ac7f4f170abaa55813c9e1b670ee6d018-1542x969.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-11-27T10:00:20.169712+00:00"
-  },
-  {
-    "title": "The absolute best Black Friday deals we’ve found (so far)",
-    "category": "CRYPTO",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "image": "",
-    "published": "2026-11-27T10:00:23.678914+00:00"
-  },
-  {
-    "title": "Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/ethereum-2-scaled-e1795764449268.jpg",
-    "published": "2026-11-27T08:00:18.757618+00:00"
-  },
-  {
-    "title": "New York AG secures $1.37B court judgment against NovaTech founders",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/new-york-ag-137b-court-judgment-novatech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25608EVZEXN61YVC0S0C6R6/regulation-judgement-judge-crypto-breaking-news.jpg",
-    "published": "2026-11-27T07:30:17.159993+00:00"
-  },
-  {
-    "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/7062083f3eac875ac832f0c15d78be2612e57afe-1440x810.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-11-27T05:30:16.009136+00:00"
   }
 ]
