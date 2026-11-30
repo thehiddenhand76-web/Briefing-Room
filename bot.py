@@ -14,6 +14,14 @@ import requests
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "@thebriefingroom99").strip()
 
+X_API_KEY = os.getenv("X_API_KEY", "").strip()
+X_API_SECRET = os.getenv("X_API_SECRET", "").strip()
+X_ACCESS_TOKEN = os.getenv("X_ACCESS_TOKEN", "").strip()
+X_ACCESS_TOKEN_SECRET = os.getenv("X_ACCESS_TOKEN_SECRET", "").strip()
+
+MANUAL_POST_PATH = "manual_post.json"
+MANUAL_CATEGORIES = ("POLITICS", "MACRO", "STOCKS", "CRYPTO", "NEWS")
+
 DB_PATH = "seen_items.db"
 FEED_JSON_PATH = "public/feed.json"
 RSS_XML_PATH = "public/rss.xml"
@@ -225,6 +233,155 @@ def send_telegram(headline: str, category: str, link: str, image_url: str) -> No
     )
 
 
+def split_x_thread(text: str, limit: int = 280) -> list:
+    """Split text into <=limit-char chunks, in order. Chunks are
+    consecutive substrings, so joining them reproduces the text exactly."""
+    chunks = []
+    rest = text
+    while rest:
+        if len(rest) <= limit:
+            chunks.append(rest)
+            break
+        cut = max(rest.rfind("\n", 0, limit), rest.rfind(" ", 0, limit))
+        if cut <= 0:
+            cut = limit
+        else:
+            cut += 1  # keep the break character with this chunk
+        chunks.append(rest[:cut])
+        rest = rest[cut:]
+    return chunks
+
+
+def send_x_thread(text: str) -> None:
+    """Post text to X as a thread if it exceeds 280 chars.
+    Best-effort: never raises, never truncates."""
+    if not (X_API_KEY and X_API_SECRET and X_ACCESS_TOKEN and X_ACCESS_TOKEN_SECRET):
+        print("X credentials missing, skipping X")
+        return
+    try:
+        import tweepy
+    except Exception as exc:
+        print(f"X post error (tweepy import failed): {exc}")
+        return
+    try:
+        client = tweepy.Client(
+            consumer_key=X_API_KEY,
+            consumer_secret=X_API_SECRET,
+            access_token=X_ACCESS_TOKEN,
+            access_token_secret=X_ACCESS_TOKEN_SECRET,
+        )
+        chunks = split_x_thread(text)
+        reply_to = None
+        for chunk in chunks:
+            if reply_to is None:
+                resp = client.create_tweet(text=chunk)
+            else:
+                resp = client.create_tweet(text=chunk, in_reply_to_tweet_id=reply_to)
+            reply_to = resp.data.get("id") if getattr(resp, "data", None) else None
+            if reply_to is None:
+                print("X post error: no tweet id returned; stopping thread")
+                return
+        print(f"Posted to X ({len(chunks)} tweet(s)).")
+    except Exception as exc:
+        print(f"X post error: {exc}")
+
+
+def send_telegram_manual(text: str, image_url: str) -> None:
+    """Send a manual post to Telegram exactly as written: no category
+    hashtag footer, no @handle footer, so it matches the X post.
+    Raises if the send fails, so the manual file is kept, not dropped."""
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
+        return
+    if image_url:
+        if len(text) <= 1024:
+            resp = requests.post(
+                f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendPhoto",
+                data={"chat_id": TELEGRAM_CHAT_ID, "photo": image_url, "caption": text},
+                timeout=15,
+            )
+            if resp.ok:
+                return
+        else:
+            requests.post(
+                f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendPhoto",
+                data={"chat_id": TELEGRAM_CHAT_ID, "photo": image_url},
+                timeout=15,
+            )
+    resp = requests.post(
+        f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage",
+        data={"chat_id": TELEGRAM_CHAT_ID, "text": text, "disable_web_page_preview": False},
+        timeout=15,
+    )
+    if not resp.ok:
+        raise RuntimeError(f"Telegram send failed: HTTP {resp.status_code}")
+
+
+def handle_manual_post(conn, key_col, new_items, posted_count):
+    """Post manual_post.json once to Telegram (+ X thread, best-effort).
+    Returns the updated posted_count. Deletes the file only after the
+    Telegram send succeeds; a malformed file or missing credentials
+    leaves it in place."""
+    if not os.path.exists(MANUAL_POST_PATH):
+        return posted_count
+    try:
+        with open(MANUAL_POST_PATH, "r", encoding="utf-8") as f:
+            manual = json.load(f)
+    except Exception as exc:
+        print(f"Manual post error: could not read {MANUAL_POST_PATH}: {exc}")
+        return posted_count
+    if not isinstance(manual, dict):
+        print(f"Manual post error: {MANUAL_POST_PATH} is not a JSON object; leaving file in place")
+        return posted_count
+    raw_title = manual.get("title")
+    if not isinstance(raw_title, str) or not raw_title.strip():
+        print(f"Manual post error: {MANUAL_POST_PATH} has no non-empty title; leaving file in place")
+        return posted_count
+    # Preserve newlines as written; strip only blank lines at the ends.
+    title_lines = raw_title.split("\n")
+    while title_lines and not title_lines[0].strip():
+        title_lines.pop(0)
+    while title_lines and not title_lines[-1].strip():
+        title_lines.pop()
+    headline = "\n".join(title_lines)
+    if not headline.strip():
+        print(f"Manual post error: {MANUAL_POST_PATH} title is blank; leaving file in place")
+        return posted_count
+    category = str(manual.get("category") or "NEWS").strip().upper()
+    if category not in MANUAL_CATEGORIES:
+        category = "NEWS"
+    link = str(manual.get("link") or SITE_URL).strip() or SITE_URL
+    image_url = str(manual.get("image") or "").strip()
+    source = extract_source(link) if link != SITE_URL else "The Briefing Room"
+    # One shared text for both destinations: same wording, same link.
+    shared_text = headline if link == SITE_URL else f"{headline}\n\n{link}"
+    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
+        print("Manual post error: Telegram credentials missing; leaving manual_post.json in place")
+        return posted_count
+    try:
+        send_telegram_manual(shared_text, image_url)
+    except Exception as exc:
+        print(f"Manual post Telegram error: {exc}")
+        return posted_count
+    posted_count += 1
+    send_x_thread(shared_text)
+    new_items.append({
+        "title": headline,
+        "category": category,
+        "source": source,
+        "link": link,
+        "image": image_url,
+        "published": datetime.now(timezone.utc).isoformat(),
+    })
+    if link != SITE_URL:
+        mark_seen(conn, key_col, link, headline, category)
+    try:
+        os.remove(MANUAL_POST_PATH)
+        print("Manual post sent to Telegram; manual_post.json removed.")
+    except Exception as exc:
+        print(f"Manual post warning: sent but could not delete {MANUAL_POST_PATH}: {exc}")
+    return posted_count
+
+
 def load_existing_feed() -> list:
     if not os.path.exists(FEED_JSON_PATH):
         return []
@@ -300,6 +457,7 @@ def main() -> None:
     existing_items = load_existing_feed()
     new_items = []
     posted_count = 0
+    posted_count = handle_manual_post(conn, key_col, new_items, posted_count)
 
     headers = {"User-Agent": "Mozilla/5.0 (compatible; TheBriefingRoomBot/1.0)"}
 
