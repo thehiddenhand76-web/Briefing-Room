@@ -1,5 +1,37 @@
 [
   {
+    "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/401bfec40039dbd71d0f355d9682b235969fc70b-6808x4539.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-11-30T23:30:20.305011+00:00"
+  },
+  {
+    "title": "U.S. Senate committee advances CFTC nominees to final vote",
+    "category": "POLITICS",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/9ed9d32e6d13c4d1774fc700a5049226f61c3eab-1927x1084.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-11-30T23:30:22.411802+00:00"
+  },
+  {
+    "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png",
+    "published": "2026-11-30T23:30:24.744960+00:00"
+  },
+  {
+    "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "image": "",
+    "published": "2026-11-30T23:30:28.136695+00:00"
+  },
+  {
     "title": "Mercado Bitcoin restores more trading services after $49M hack",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -926,37 +958,5 @@
     "link": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EVTBT6HP6DPAEHWFE95N9V/stronger-china-flag-overlay.jpeg",
     "published": "2026-11-27T18:00:18.860102+00:00"
-  },
-  {
-    "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/malware-code-decrypt-style-gID_7.jpg",
-    "published": "2026-11-27T18:00:21.018620+00:00"
-  },
-  {
-    "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
-    "category": "POLITICS",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png",
-    "published": "2026-11-27T17:30:19.611729+00:00"
-  },
-  {
-    "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8ESH2B3W3M02NVS1RNS6AQH/crypto-bitcoin-btc-price-960x640-960x640.webp",
-    "published": "2026-11-27T17:00:26.714343+00:00"
-  },
-  {
-    "title": "The best Black Friday deals on AirPods, MacBooks, and other Apple gear",
-    "category": "STOCKS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-    "image": "",
-    "published": "2026-11-27T17:00:29.922526+00:00"
   }
 ]
