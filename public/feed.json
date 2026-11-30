@@ -1,5 +1,61 @@
 [
   {
+    "title": "JUST IN: Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/d9828d5a1dcf4e1f9551968a3a6c2c75a4fc3166-3657x2057.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-11-30T13:30:15.866541+00:00"
+  },
+  {
+    "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3V0V4DAMBZA0R7RFXS3ES6D/hi-why-low-latency-is-important-for-cryptocurrency-exchanges-explained-strategy.jpg",
+    "published": "2026-11-30T13:30:17.903998+00:00"
+  },
+  {
+    "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+    "category": "STOCKS",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P7C208S84M8KYHK8T0G2JK/hi-binance-spotlight-1.jpg",
+    "published": "2026-11-30T13:30:19.889209+00:00"
+  },
+  {
+    "title": "JUST IN: Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1321755029-scaled-e1796038018634.jpg",
+    "published": "2026-11-30T13:30:22.022991+00:00"
+  },
+  {
+    "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png",
+    "published": "2026-11-30T13:30:24.065754+00:00"
+  },
+  {
+    "title": "Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag",
+    "category": "STOCKS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag",
+    "image": "",
+    "published": "2026-11-30T13:30:27.021980+00:00"
+  },
+  {
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "image": "",
+    "published": "2026-11-30T13:30:29.001447+00:00"
+  },
+  {
     "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -902,61 +958,5 @@
     "link": "https://www.theblock.co/news/markets/2026-11-26-jpmorgan-bitcoin-capitulation-strategy-low-nav-multiple-447007",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1395728828.jpg",
     "published": "2026-11-26T16:30:15.642201+00:00"
-  },
-  {
-    "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-    "category": "STOCKS",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-    "image": "",
-    "published": "2026-11-26T16:30:18.538654+00:00"
-  },
-  {
-    "title": "GTA VI developers vote against unionization",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
-    "image": "",
-    "published": "2026-11-26T16:00:30.982099+00:00"
-  },
-  {
-    "title": "OpenAI Fixes ChatGPT Billing Error, Promises to Make it 40% Worse",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/greedy-man-decrypt-style-gID_7.jpg",
-    "published": "2026-11-26T15:30:21.821343+00:00"
-  },
-  {
-    "title": "Elon Musk Says ‘Multiplanetary’ SpaceX Could Be Worth $118 Quintillion. Yes, Quintillion",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384043/elon-musk-says-multiplanetary-spacex-could-be-worth-118-quintillion-yes-quintillion",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png",
-    "published": "2026-11-26T15:00:23.346157+00:00"
-  },
-  {
-    "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-    "category": "MACRO",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-    "image": "",
-    "published": "2026-11-26T15:00:26.097533+00:00"
-  },
-  {
-    "title": "Spain gives anti-laundering unit power to freeze crypto accounts without a judge",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/business/2026/11/26/spain-gives-anti-laundering-unit-power-to-freeze-crypto-accounts-without-a-judge",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/323210c28533ae279cbc3e36b349743bedce4346-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-11-26T14:30:15.496799+00:00"
-  },
-  {
-    "title": "Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/cournot-raise-5m-e1795702816762-gID_7.png",
-    "published": "2026-11-26T14:30:17.860162+00:00"
   }
 ]
