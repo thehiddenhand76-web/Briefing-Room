@@ -1,5 +1,29 @@
 [
   {
+    "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/408ed3165110133c7bac2891f74e905457686895-7352x5453.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-01T13:30:17.866332+00:00"
+  },
+  {
+    "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png",
+    "published": "2026-12-01T13:30:20.252275+00:00"
+  },
+  {
+    "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
+    "category": "POLITICS",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg",
+    "published": "2026-12-01T13:30:22.203476+00:00"
+  },
+  {
     "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-11-29T13:00:18.884875+00:00"
-  },
-  {
-    "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-    "category": "MACRO",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-89518427",
-    "published": "2026-11-29T12:30:14.566641+00:00"
-  },
-  {
-    "title": "AI agents can already move money — who is accountable when they get it wrong?",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg",
-    "published": "2026-11-29T12:00:17.656326+00:00"
-  },
-  {
-    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg",
-    "published": "2026-11-29T11:00:51.238525+00:00"
   }
 ]
