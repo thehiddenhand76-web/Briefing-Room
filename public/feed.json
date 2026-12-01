@@ -1,5 +1,13 @@
 [
   {
+    "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/0c7f354b349fc40ffa645c7a28151ceda9c60628-1498x840.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-01T07:00:23.991539+00:00"
+  },
+  {
     "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -950,13 +958,5 @@
     "link": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/Open-AI-decrypt-style-01-gID_7.png",
     "published": "2026-11-27T22:00:16.534540+00:00"
-  },
-  {
-    "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3AEQ9Y8JV78QH3H8M1G3403/analitycs2021-hype-1.jpg",
-    "published": "2026-11-27T21:30:16.087889+00:00"
   }
 ]
