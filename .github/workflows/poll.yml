@@ -1,6 +1,8 @@
 name: Run Briefing Room bot
 
 on:
+  schedule:
+    - cron: "*/8 * * * *"
   workflow_dispatch:
 
 permissions:
