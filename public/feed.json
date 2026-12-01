@@ -1,5 +1,21 @@
 [
   {
+    "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6QG003R8ZCE5QP9PXM52EXH/cryptography.jpg",
+    "published": "2026-12-01T14:00:24.770145+00:00"
+  },
+  {
+    "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/quantum-scaled-e1795589447222.jpg",
+    "published": "2026-12-01T14:00:27.065064+00:00"
+  },
+  {
     "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-40700576",
     "published": "2026-11-29T14:30:17.002395+00:00"
-  },
-  {
-    "title": "In search of ‘Mormon Talarico’: Utah Dems hunt for their 2028 Senate candidate",
-    "category": "POLITICS",
-    "source": "POLITICO.COM",
-    "link": "https://www.politico.com/news/2026/11/29/utah-democrats-challenge-mike-lee-2028-01183565",
-    "image": "https://static.politico.com/f2/db/3deffc88453c992a3614ddbbcd68/u-s-congress-24760.jpg",
-    "published": "2026-11-29T14:30:19.957660+00:00"
-  },
-  {
-    "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-11-29T13:00:18.884875+00:00"
   }
 ]
