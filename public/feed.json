@@ -1,5 +1,29 @@
 [
   {
+    "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/140ea4eedef22aa3b252e5407e6a61d4334a9493-1030x579.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-01T14:30:15.582985+00:00"
+  },
+  {
+    "title": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-14.png",
+    "published": "2026-12-01T14:30:17.905128+00:00"
+  },
+  {
+    "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png",
+    "published": "2026-12-01T14:30:20.020711+00:00"
+  },
+  {
     "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/84db6d32026570ec7a089f8e5735a2a2ecf53946-1324x532.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-11-29T18:30:14.449329+00:00"
-  },
-  {
-    "title": "JUST IN: Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png",
-    "published": "2026-11-29T17:30:16.980500+00:00"
-  },
-  {
-    "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/ai-prompt-injection-learn-gID_7-pID_4.png",
-    "published": "2026-11-29T16:30:17.479660+00:00"
-  },
-  {
-    "title": "JUST IN: A stock-market bottom could be forming — but the Fed remains a wild card",
-    "category": "MACRO",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-40700576",
-    "published": "2026-11-29T14:30:17.002395+00:00"
   }
 ]
