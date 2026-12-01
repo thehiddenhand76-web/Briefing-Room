@@ -1,5 +1,29 @@
 [
   {
+    "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+    "category": "POLITICS",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/a6f1ad6c9dfeeeeae1426f948258539df4c3c302-7877x5254.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-01T16:00:23.185151+00:00"
+  },
+  {
+    "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/mika-baumeister-Tz1k07Jl2no-unsplash-scaled.jpg",
+    "published": "2026-12-01T16:00:25.545506+00:00"
+  },
+  {
+    "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+    "image": "",
+    "published": "2026-12-01T16:00:29.359536+00:00"
+  },
+  {
     "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -934,29 +958,5 @@
     "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/11/world-liberty-financial-wlfi-trump-decrypt-style-gID_7.jpg",
     "published": "2026-11-30T11:00:25.454820+00:00"
-  },
-  {
-    "title": "India’s economy expands 7.9% in the second quarter, beating estimates",
-    "category": "MACRO",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-    "image": "",
-    "published": "2026-11-30T11:00:27.883521+00:00"
-  },
-  {
-    "title": "Shawn Fain, 2028’s dark horse?",
-    "category": "POLITICS",
-    "source": "POLITICO.COM",
-    "link": "https://www.politico.com/video/2026/11/30/shawn-fain-2028s-dark-horse-2238443",
-    "image": "",
-    "published": "2026-11-30T11:00:30.088918+00:00"
-  },
-  {
-    "title": "French Senate advances 2027 budget with higher proposed crypto fines",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M59SSVV6QT83TT37RVGQG9M0/hi-what-can-other-algorithmic-stablecoins-learn-for-tougher-limits-france.jpg",
-    "published": "2026-11-30T10:30:18.526032+00:00"
   }
 ]
