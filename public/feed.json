@@ -1,5 +1,37 @@
 [
   {
+    "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2207685673-scaled.jpg",
+    "published": "2026-12-01T20:00:23.223628+00:00"
+  },
+  {
+    "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/malware-code-decrypt-style-gID_7.jpg",
+    "published": "2026-12-01T20:00:25.478440+00:00"
+  },
+  {
+    "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+    "category": "POLITICS",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+    "image": "",
+    "published": "2026-12-01T20:00:28.554085+00:00"
+  },
+  {
+    "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+    "image": "",
+    "published": "2026-12-01T20:00:31.134075+00:00"
+  },
+  {
     "title": "Wrapped 2026: the annual app recaps are back again",
     "category": "POLITICS",
     "source": "THEVERGE.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/d9828d5a1dcf4e1f9551968a3a6c2c75a4fc3166-3657x2057.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-11-30T13:30:15.866541+00:00"
-  },
-  {
-    "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3V0V4DAMBZA0R7RFXS3ES6D/hi-why-low-latency-is-important-for-cryptocurrency-exchanges-explained-strategy.jpg",
-    "published": "2026-11-30T13:30:17.903998+00:00"
-  },
-  {
-    "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-    "category": "STOCKS",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P7C208S84M8KYHK8T0G2JK/hi-binance-spotlight-1.jpg",
-    "published": "2026-11-30T13:30:19.889209+00:00"
-  },
-  {
-    "title": "JUST IN: Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1321755029-scaled-e1796038018634.jpg",
-    "published": "2026-11-30T13:30:22.022991+00:00"
-  },
-  {
-    "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png",
-    "published": "2026-11-30T13:30:24.065754+00:00"
   }
 ]
