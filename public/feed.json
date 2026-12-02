@@ -1,5 +1,29 @@
 [
   {
+    "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg",
+    "published": "2026-12-02T21:00:23.094168+00:00"
+  },
+  {
+    "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-brain-hand-gID_7.png",
+    "published": "2026-12-02T21:00:25.342730+00:00"
+  },
+  {
+    "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+    "category": "POLITICS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-61613943",
+    "published": "2026-12-02T21:00:27.599993+00:00"
+  },
+  {
     "title": "Why Coinbase took its stablecoin rewards case to the Fed",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png",
     "published": "2026-12-01T14:30:20.020711+00:00"
-  },
-  {
-    "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6QG003R8ZCE5QP9PXM52EXH/cryptography.jpg",
-    "published": "2026-12-01T14:00:24.770145+00:00"
-  },
-  {
-    "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/quantum-scaled-e1795589447222.jpg",
-    "published": "2026-12-01T14:00:27.065064+00:00"
-  },
-  {
-    "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/408ed3165110133c7bac2891f74e905457686895-7352x5453.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-01T13:30:17.866332+00:00"
   }
 ]
