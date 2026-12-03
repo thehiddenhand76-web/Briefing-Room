@@ -1,5 +1,21 @@
 [
   {
+    "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/91d56b43354a2042a72ae4de335bb59b7b109544-1392x896.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T13:00:27.645458+00:00"
+  },
+  {
+    "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-09500203",
+    "published": "2026-12-03T13:00:30.166518+00:00"
+  },
+  {
     "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-70952254",
     "published": "2026-12-01T22:00:21.478123+00:00"
-  },
-  {
-    "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-08108156",
-    "published": "2026-12-01T22:00:23.453149+00:00"
-  },
-  {
-    "title": "Best Buy is selling physical movies in stores again",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-    "image": "",
-    "published": "2026-12-01T22:00:26.465541+00:00"
   }
 ]
