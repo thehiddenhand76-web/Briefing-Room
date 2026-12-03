@@ -1,5 +1,21 @@
 [
   {
+    "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1300f1efb8ca22390aec28514ec7b5e445a3d9e8-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T09:00:27.219501+00:00"
+  },
+  {
+    "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022-1280x853.webp",
+    "published": "2026-12-03T09:00:29.195782+00:00"
+  },
+  {
     "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-91816851",
     "published": "2026-12-01T18:00:19.387645+00:00"
-  },
-  {
-    "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-    "category": "POLITICS",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png",
-    "published": "2026-12-01T17:30:29.153288+00:00"
-  },
-  {
-    "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp",
-    "published": "2026-12-01T17:30:31.311202+00:00"
   }
 ]
