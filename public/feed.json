@@ -1,5 +1,13 @@
 [
   {
+    "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/acf831401ea851c7551eb13183b3f53d9be886a8-7146x4766.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T07:30:17.672288+00:00"
+  },
+  {
     "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -950,13 +958,5 @@
     "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp",
     "published": "2026-12-01T17:30:31.311202+00:00"
-  },
-  {
-    "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
-    "published": "2026-12-01T17:30:33.606809+00:00"
   }
 ]
