@@ -1,5 +1,37 @@
 [
   {
+    "title": "JUST IN: U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/96c55d55f29036ebef0fc42b03f9a33123a0e40b-2181x1100.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T10:30:18.528835+00:00"
+  },
+  {
+    "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/7eadb20499330ccb64b6eca785d5b05a2b430e2d-1506x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T10:30:20.479354+00:00"
+  },
+  {
+    "title": "JUST IN: Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-down-decrypt-style-gID_7.png",
+    "published": "2026-12-03T10:30:22.614720+00:00"
+  },
+  {
+    "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "image": "",
+    "published": "2026-12-03T10:30:25.297406+00:00"
+  },
+  {
     "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -926,37 +958,5 @@
     "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2207685673-scaled.jpg",
     "published": "2026-12-01T20:00:23.223628+00:00"
-  },
-  {
-    "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/malware-code-decrypt-style-gID_7.jpg",
-    "published": "2026-12-01T20:00:25.478440+00:00"
-  },
-  {
-    "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-    "category": "POLITICS",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-    "image": "",
-    "published": "2026-12-01T20:00:28.554085+00:00"
-  },
-  {
-    "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-    "image": "",
-    "published": "2026-12-01T20:00:31.134075+00:00"
-  },
-  {
-    "title": "Wrapped 2026: the annual app recaps are back again",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-    "image": "",
-    "published": "2026-12-01T19:30:31.617055+00:00"
   }
 ]
