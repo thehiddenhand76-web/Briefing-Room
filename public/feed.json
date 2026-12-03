@@ -1,5 +1,21 @@
 [
   {
+    "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1b635498f6e49c55c2a6cd6ec8c6308015419084-799x533.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T07:00:17.736784+00:00"
+  },
+  {
+    "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
+    "category": "POLITICS",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2306499269-594x594-1-e1796280025144.jpg",
+    "published": "2026-12-03T07:00:20.066222+00:00"
+  },
+  {
     "title": "JUST IN: Bitcoin falls under $58,000 on renewed 50bps Fed hike talk, Trump Media loan fallout",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -942,21 +958,5 @@
     "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
     "published": "2026-12-01T17:30:33.606809+00:00"
-  },
-  {
-    "title": "JUST IN: WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-    "category": "POLITICS",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2f5cb0c0f6d5f289b42230f0ca14cd77e71f0a3-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-01T17:00:19.617665+00:00"
-  },
-  {
-    "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229944307-scaled.jpg",
-    "published": "2026-12-01T17:00:21.918136+00:00"
   }
 ]
