@@ -1,5 +1,45 @@
 [
   {
+    "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2183658093-scaled.jpg",
+    "published": "2026-12-03T18:00:21.758962+00:00"
+  },
+  {
+    "title": "JUST IN: SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2284893729-594x594-1.jpg",
+    "published": "2026-12-03T18:00:23.875542+00:00"
+  },
+  {
+    "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-14504368",
+    "published": "2026-12-03T18:00:26.386728+00:00"
+  },
+  {
+    "title": "JUST IN: Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-84567712",
+    "published": "2026-12-03T18:00:28.390725+00:00"
+  },
+  {
+    "title": "My AI shopping agent failed me on Black Friday",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "image": "",
+    "published": "2026-12-03T18:00:31.384061+00:00"
+  },
+  {
     "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -918,45 +958,5 @@
     "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-15.png",
     "published": "2026-12-02T11:00:24.072280+00:00"
-  },
-  {
-    "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-    "category": "POLITICS",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg",
-    "published": "2026-12-02T11:00:26.197989+00:00"
-  },
-  {
-    "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/amit-lahav-6I-HWjwn-hk-unsplash-scaled-e1796206043358.jpg",
-    "published": "2026-12-02T10:30:15.980931+00:00"
-  },
-  {
-    "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V0K0DFSDYJFZE9HN903SHW/hi-the-q-day-prize-challenge-explained-can-quantum-computers-really-break-bitcoin.jpg",
-    "published": "2026-12-02T10:00:26.171174+00:00"
-  },
-  {
-    "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TV78BJCEGM6Y5ZQRGFAVDT/hi-bitcoin-etfs-a-beginners-guide-to-exchange-traded-funds.jpg",
-    "published": "2026-12-02T09:00:22.557377+00:00"
-  },
-  {
-    "title": "JUST IN: ‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
-    "category": "STOCKS",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/adam-aron-e1796200245583.jpg",
-    "published": "2026-12-02T09:00:24.818753+00:00"
   }
 ]
