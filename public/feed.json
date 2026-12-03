@@ -1,5 +1,37 @@
 [
   {
+    "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T17:30:17.932608+00:00"
+  },
+  {
+    "title": "Who gets paid when stablecoins reach Jamaica?",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YD0EF2VBV6X19VM6JZT127/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people67.jpg",
+    "published": "2026-12-03T17:30:20.749313+00:00"
+  },
+  {
+    "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB32VY25A3FTE6ASJYQGZF/hi-is-bitcoin-a-hedge-against-inflation-960x640.webp",
+    "published": "2026-12-03T17:30:22.776462+00:00"
+  },
+  {
+    "title": "LinkedIn still has a ton of AI posts",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "image": "",
+    "published": "2026-12-03T17:30:26.382215+00:00"
+  },
+  {
     "title": "JUST IN: Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -926,37 +958,5 @@
     "link": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/adam-aron-e1796200245583.jpg",
     "published": "2026-12-02T09:00:24.818753+00:00"
-  },
-  {
-    "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/c20ea4a368070b9a48613563086472d01b10b34f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-02T08:30:18.644510+00:00"
-  },
-  {
-    "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/4e50c9195dba15e6ee82b37a243ee05c82ea6b97-6960x4640.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-02T07:30:20.017092+00:00"
-  },
-  {
-    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6afa7aee3dd3e7c1e37e3929a4ac24b7cebaccdd-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-02T07:30:22.143672+00:00"
-  },
-  {
-    "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/254961a3adc7c5698b4ba47d0de96c8605400978-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-02T05:30:16.740407+00:00"
   }
 ]
