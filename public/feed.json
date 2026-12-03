@@ -1,5 +1,21 @@
 [
   {
+    "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-17.png",
+    "published": "2026-12-03T11:00:29.194811+00:00"
+  },
+  {
+    "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-35636027",
+    "published": "2026-12-03T11:00:31.724967+00:00"
+  },
+  {
     "title": "JUST IN: U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-55365099",
     "published": "2026-12-01T20:30:20.834704+00:00"
-  },
-  {
-    "title": "Meta is launching a new app to help you find local events",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-    "image": "",
-    "published": "2026-12-01T20:30:23.970758+00:00"
-  },
-  {
-    "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2207685673-scaled.jpg",
-    "published": "2026-12-01T20:00:23.223628+00:00"
   }
 ]
