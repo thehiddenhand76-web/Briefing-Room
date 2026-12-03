@@ -1,5 +1,37 @@
 [
   {
+    "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XSTBK0P99WN4FCZVGDY08E/article-covers-237133-is-bitcoin-mining-still-profitable-btc-miners-winter-and-the-ai-lifeline-960x640.webp",
+    "published": "2026-12-03T12:30:22.069063+00:00"
+  },
+  {
+    "title": "JUST IN: Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-866164372-scaled-e1796299251250.jpg",
+    "published": "2026-12-03T12:30:24.309289+00:00"
+  },
+  {
+    "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+    "category": "POLITICS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-61658293",
+    "published": "2026-12-03T12:30:26.617788+00:00"
+  },
+  {
+    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "category": "CRYPTO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+    "image": "",
+    "published": "2026-12-03T12:30:29.423410+00:00"
+  },
+  {
     "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
     "image": "",
     "published": "2026-12-01T22:00:26.465541+00:00"
-  },
-  {
-    "title": "A permitting-reform bill for energy projects is poised to become law — and generate higher costs for AI data centers",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-34047933",
-    "published": "2026-12-01T21:30:29.462071+00:00"
-  },
-  {
-    "title": "Anthropic seemed poised to end privacy — then its research dropped",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-    "image": "",
-    "published": "2026-12-01T21:30:32.360129+00:00"
-  },
-  {
-    "title": "JUST IN: Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-    "category": "POLITICS",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291186101-594x594-1.jpg",
-    "published": "2026-12-01T21:00:18.533032+00:00"
-  },
-  {
-    "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-    "category": "POLITICS",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/01/decrypt-style-nvidia-jensen-huang-gID_7.png",
-    "published": "2026-12-01T21:00:20.808459+00:00"
   }
 ]
