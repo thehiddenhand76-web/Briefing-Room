@@ -1,5 +1,37 @@
 [
   {
+    "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/336743f78c53d04b5160b60dfd044bfac13cf97a-2048x1365.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T15:30:35.926259+00:00"
+  },
+  {
+    "title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2209746458-scaled.jpg",
+    "published": "2026-12-03T15:30:38.207065+00:00"
+  },
+  {
+    "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+    "category": "CRYPTO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "image": "",
+    "published": "2026-12-03T15:30:41.060991+00:00"
+  },
+  {
+    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "category": "CRYPTO",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "image": "",
+    "published": "2026-12-03T15:30:43.346052+00:00"
+  },
+  {
     "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "image": "",
     "published": "2026-12-01T23:30:27.305484+00:00"
-  },
-  {
-    "title": "Congress passed a giant infrastructure bill",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-    "image": "",
-    "published": "2026-12-01T23:30:29.584963+00:00"
-  },
-  {
-    "title": "Jensen Huang’s congressional gauntlet is just getting started",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-    "image": "",
-    "published": "2026-12-01T23:30:31.738967+00:00"
-  },
-  {
-    "title": "JUST IN: U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-    "category": "POLITICS",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e6a479e8a6bf55e1ed95d1bcac3dfdd338fcd666-1159x805.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-01T23:00:26.195931+00:00"
-  },
-  {
-    "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/Open-AI-decrypt-style-01-gID_7.png",
-    "published": "2026-12-01T23:00:28.641561+00:00"
   }
 ]
