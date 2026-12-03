@@ -1,5 +1,29 @@
 [
   {
+    "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg",
+    "published": "2026-12-03T11:30:19.787414+00:00"
+  },
+  {
+    "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png",
+    "published": "2026-12-03T11:30:22.081718+00:00"
+  },
+  {
+    "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/algorand-decrypt-style-gID_7.jpg",
+    "published": "2026-12-03T11:30:24.188659+00:00"
+  },
+  {
     "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -934,29 +958,5 @@
     "link": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-63619026",
     "published": "2026-12-01T21:00:23.251262+00:00"
-  },
-  {
-    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "image": "",
-    "published": "2026-12-01T21:00:26.362131+00:00"
-  },
-  {
-    "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg",
-    "published": "2026-12-01T20:30:18.572964+00:00"
-  },
-  {
-    "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-55365099",
-    "published": "2026-12-01T20:30:20.834704+00:00"
   }
 ]
