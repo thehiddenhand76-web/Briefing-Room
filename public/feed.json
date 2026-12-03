@@ -1,5 +1,21 @@
 [
   {
+    "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg",
+    "published": "2026-12-03T09:30:26.919249+00:00"
+  },
+  {
+    "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TT04NRQW5ZT4N0NKF93CJB/thorchain-auction.png",
+    "published": "2026-12-03T09:30:28.823178+00:00"
+  },
+  {
     "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-865708362-scaled.jpg",
     "published": "2026-12-01T19:00:26.982231+00:00"
-  },
-  {
-    "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
-    "category": "STOCKS",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/nvidia-logo-decrypt-style-01-gID_7.png",
-    "published": "2026-12-01T18:30:17.674781+00:00"
-  },
-  {
-    "title": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-91816851",
-    "published": "2026-12-01T18:00:19.387645+00:00"
   }
 ]
