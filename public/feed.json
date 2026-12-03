@@ -1,5 +1,21 @@
 [
   {
+    "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg",
+    "published": "2026-12-03T19:00:13.622449+00:00"
+  },
+  {
+    "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2022/11/BLOCKCHAIN-copy-gID_5-pID_2.png",
+    "published": "2026-12-03T19:00:16.064870+00:00"
+  },
+  {
     "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
     "image": "",
     "published": "2026-12-02T12:30:28.463365+00:00"
-  },
-  {
-    "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/bf5441d88362ae105414a7818250beab4efffa8c-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-02T12:00:20.634727+00:00"
-  },
-  {
-    "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-24011456",
-    "published": "2026-12-02T12:00:23.001828+00:00"
   }
 ]
