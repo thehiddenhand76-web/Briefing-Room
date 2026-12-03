@@ -1,5 +1,45 @@
 [
   {
+    "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/5b447737cbb37b580c1293c8d94722780d032652-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-03T18:30:25.453856+00:00"
+  },
+  {
+    "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png",
+    "published": "2026-12-03T18:30:27.915766+00:00"
+  },
+  {
+    "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/satoshi-nakamoto-statue-lugano-gID_7.jpg",
+    "published": "2026-12-03T18:30:28.874598+00:00"
+  },
+  {
+    "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-17346775",
+    "published": "2026-12-03T18:30:31.316800+00:00"
+  },
+  {
+    "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "image": "",
+    "published": "2026-12-03T18:30:34.629430+00:00"
+  },
+  {
     "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -918,45 +958,5 @@
     "link": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-24011456",
     "published": "2026-12-02T12:00:23.001828+00:00"
-  },
-  {
-    "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/83dfb9c33805128364cac2147e3f9d1df481deb6-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-02T11:30:18.955460+00:00"
-  },
-  {
-    "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8V37YN9PM76S641XK17PM3E/hi-what-is-segwit-explained2-960x640.webp",
-    "published": "2026-12-02T11:30:21.080056+00:00"
-  },
-  {
-    "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-    "category": "MACRO",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-53859651",
-    "published": "2026-12-02T11:30:23.781424+00:00"
-  },
-  {
-    "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-    "category": "POLITICS",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TYXMZEPKM8C6KMMG8YBNJV/trump-and-stablecoin-coming-through.jpg",
-    "published": "2026-12-02T11:00:21.897109+00:00"
-  },
-  {
-    "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-15.png",
-    "published": "2026-12-02T11:00:24.072280+00:00"
   }
 ]
