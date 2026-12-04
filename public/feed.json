@@ -1,5 +1,45 @@
 [
   {
+    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg",
+    "published": "2026-12-04T16:30:17.654086+00:00"
+  },
+  {
+    "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-901806188-scaled.jpg",
+    "published": "2026-12-04T16:30:19.907131+00:00"
+  },
+  {
+    "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/ethlabs-interview-2.png",
+    "published": "2026-12-04T16:30:21.966551+00:00"
+  },
+  {
+    "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-03171916",
+    "published": "2026-12-04T16:30:24.161003+00:00"
+  },
+  {
+    "title": "‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money?",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-67672307",
+    "published": "2026-12-04T16:30:26.116263+00:00"
+  },
+  {
     "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -918,45 +958,5 @@
     "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png",
     "published": "2026-12-03T11:30:22.081718+00:00"
-  },
-  {
-    "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/algorand-decrypt-style-gID_7.jpg",
-    "published": "2026-12-03T11:30:24.188659+00:00"
-  },
-  {
-    "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-17.png",
-    "published": "2026-12-03T11:00:29.194811+00:00"
-  },
-  {
-    "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-35636027",
-    "published": "2026-12-03T11:00:31.724967+00:00"
-  },
-  {
-    "title": "JUST IN: U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/96c55d55f29036ebef0fc42b03f9a33123a0e40b-2181x1100.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-03T10:30:18.528835+00:00"
-  },
-  {
-    "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/7eadb20499330ccb64b6eca785d5b05a2b430e2d-1506x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-03T10:30:20.479354+00:00"
   }
 ]
