@@ -1,5 +1,29 @@
 [
   {
+    "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-04T15:30:18.620597+00:00"
+  },
+  {
+    "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-02343593",
+    "published": "2026-12-04T15:30:21.109972+00:00"
+  },
+  {
+    "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+    "image": "",
+    "published": "2026-12-04T15:30:24.407306+00:00"
+  },
+  {
     "title": "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
     "category": "STOCKS",
     "source": "MARKETWATCH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-20749866",
     "published": "2026-12-03T10:00:21.512140+00:00"
-  },
-  {
-    "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XFP27HEBQ5FD8EB759ZN92/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.jpg",
-    "published": "2026-12-03T09:30:26.919249+00:00"
-  },
-  {
-    "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8TT04NRQW5ZT4N0NKF93CJB/thorchain-auction.png",
-    "published": "2026-12-03T09:30:28.823178+00:00"
-  },
-  {
-    "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1300f1efb8ca22390aec28514ec7b5e445a3d9e8-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-03T09:00:27.219501+00:00"
   }
 ]
