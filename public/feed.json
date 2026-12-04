@@ -1,5 +1,29 @@
 [
   {
+    "title": "JUST IN: Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/36ee743ef95991d373291bcde1ffd918aaf8cb10-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-04T12:00:40.451423+00:00"
+  },
+  {
+    "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1917725893-scaled-e1796383195675.jpg",
+    "published": "2026-12-04T12:00:42.739842+00:00"
+  },
+  {
+    "title": "JUST IN: Fortune 500 companies aren’t driving the AI boom, JPMorgan warns. Who’s actually buying is a red flag.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-09784368",
+    "published": "2026-12-04T12:00:45.033720+00:00"
+  },
+  {
     "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -934,29 +958,5 @@
     "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-openai-logo-2-gID_7.png",
     "published": "2026-12-02T23:00:20.616199+00:00"
-  },
-  {
-    "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png",
-    "published": "2026-12-02T22:30:16.452689+00:00"
-  },
-  {
-    "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
-    "published": "2026-12-02T22:30:18.567481+00:00"
-  },
-  {
-    "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-    "image": "",
-    "published": "2026-12-02T22:30:21.431019+00:00"
   }
 ]
