@@ -1,5 +1,37 @@
 [
   {
+    "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+    "category": "MACRO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/96315225ecbf1c0d74045ce4e0f98472d39ee7ec-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-04T14:00:22.974255+00:00"
+  },
+  {
+    "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-21.png",
+    "published": "2026-12-04T14:00:25.339734+00:00"
+  },
+  {
+    "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+    "image": "",
+    "published": "2026-12-04T14:00:28.155228+00:00"
+  },
+  {
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "image": "",
+    "published": "2026-12-04T14:00:30.784310+00:00"
+  },
+  {
     "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/acf831401ea851c7551eb13183b3f53d9be886a8-7146x4766.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-12-03T07:30:17.672288+00:00"
-  },
-  {
-    "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1b635498f6e49c55c2a6cd6ec8c6308015419084-799x533.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-03T07:00:17.736784+00:00"
-  },
-  {
-    "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
-    "category": "POLITICS",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2306499269-594x594-1-e1796280025144.jpg",
-    "published": "2026-12-03T07:00:20.066222+00:00"
-  },
-  {
-    "title": "JUST IN: Bitcoin falls under $58,000 on renewed 50bps Fed hike talk, Trump Media loan fallout",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/26afa67860b8cc04128c29d4ea1f27275fb8403c-2190x1086.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-03T06:00:19.735945+00:00"
-  },
-  {
-    "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8X6ZWC8GA8E88A2N5BYBEGF/hi-us-crypto-regulation-is-pushing-its-way-to-clarity-act-3.jpg",
-    "published": "2026-12-03T06:00:21.833840+00:00"
   }
 ]
