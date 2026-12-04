@@ -1,5 +1,21 @@
 [
   {
+    "title": "JUST IN: Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/f4a228a5efee09ddf1a4794d1aa38e3c3f2a1435-812x510.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-04T11:00:23.284112+00:00"
+  },
+  {
+    "title": "Inside the leadership turmoil at a top LGBTQ+ political group",
+    "category": "MACRO",
+    "source": "POLITICO.COM",
+    "link": "https://www.politico.com/news/2026/12/04/lgbtq-victory-fund-staff-leadership-01192892",
+    "image": "https://static.politico.com/77/99/b01092d8407cb80d458de46a82d9/https-delivery-gettyimages.com/downloads/2078569925",
+    "published": "2026-12-04T11:00:27.644335+00:00"
+  },
+  {
     "title": "JUST IN: OpenAI revenue said to fall short of target, sparking global AI selloff",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-52891768",
     "published": "2026-12-02T21:30:28.188910+00:00"
-  },
-  {
-    "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg",
-    "published": "2026-12-02T21:00:23.094168+00:00"
-  },
-  {
-    "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-brain-hand-gID_7.png",
-    "published": "2026-12-02T21:00:25.342730+00:00"
   }
 ]
