@@ -1,5 +1,37 @@
 [
   {
+    "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/dbdb1e8ceeb2441705d995c2b24bacd5c72c0738-3840x2160.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-04T11:30:27.071236+00:00"
+  },
+  {
+    "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
+    "published": "2026-12-04T11:30:29.621796+00:00"
+  },
+  {
+    "title": "Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-14504368",
+    "published": "2026-12-04T11:30:31.704577+00:00"
+  },
+  {
+    "title": "Googlebooks now let you remap Caps Lock",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+    "image": "",
+    "published": "2026-12-04T11:30:34.219842+00:00"
+  },
+  {
     "title": "JUST IN: Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
     "image": "",
     "published": "2026-12-02T22:30:21.431019+00:00"
-  },
-  {
-    "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WA9XQSG19QZDF2YMWXRE3N/hi-the-quantum-gap-why-bitcoin-and-ethereum-are-taking-opposite-paths-on-security.jpg",
-    "published": "2026-12-02T22:00:21.901499+00:00"
-  },
-  {
-    "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/Bitcoin-B2-decrypt-style-gID_7.png",
-    "published": "2026-12-02T21:30:23.661542+00:00"
-  },
-  {
-    "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-69632231",
-    "published": "2026-12-02T21:30:26.102275+00:00"
-  },
-  {
-    "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-52891768",
-    "published": "2026-12-02T21:30:28.188910+00:00"
   }
 ]
