@@ -1,5 +1,13 @@
 [
   {
+    "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/791b6442838fa5ca5b92c6faaf69857fb6be9b1b-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-04T07:00:22.400658+00:00"
+  },
+  {
     "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -950,13 +958,5 @@
     "link": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2281093568-scaled.jpg",
     "published": "2026-12-02T20:00:31.284532+00:00"
-  },
-  {
-    "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1339662679.jpg",
-    "published": "2026-12-02T20:00:33.357690+00:00"
   }
 ]
