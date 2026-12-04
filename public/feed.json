@@ -1,5 +1,37 @@
 [
   {
+    "title": "JUST IN: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/728f1c4d7d3e3ad57795074a8f7602efad6c0fb7-5636x3170.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-04T20:30:36.033500+00:00"
+  },
+  {
+    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5YMN410HHB04XQCTHZ2P4NF/crypto-bitcoin-storage.jpg",
+    "published": "2026-12-04T20:30:38.292659+00:00"
+  },
+  {
+    "title": "JUST IN: Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg",
+    "published": "2026-12-04T20:30:40.645643+00:00"
+  },
+  {
+    "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-96184468",
+    "published": "2026-12-04T20:30:42.871863+00:00"
+  },
+  {
     "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -926,37 +958,5 @@
     "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1039977276-scaled.jpg",
     "published": "2026-12-03T16:30:23.294105+00:00"
-  },
-  {
-    "title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
-    "category": "MACRO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Tokenization-Briefing-Cover-1201.jpg",
-    "published": "2026-12-03T16:30:25.275166+00:00"
-  },
-  {
-    "title": "EA shows off first trailer for Iron Man, launching in 2027",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer",
-    "image": "",
-    "published": "2026-12-03T16:30:28.207089+00:00"
-  },
-  {
-    "title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
-    "category": "STOCKS",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/maxim-hopman-fiXLQXAhCfk-unsplash-scaled.jpg",
-    "published": "2026-12-03T16:00:24.349938+00:00"
-  },
-  {
-    "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/336743f78c53d04b5160b60dfd044bfac13cf97a-2048x1365.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-03T15:30:35.926259+00:00"
   }
 ]
