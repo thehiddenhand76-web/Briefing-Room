@@ -1,5 +1,37 @@
 [
   {
+    "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1309799127-scaled.jpg",
+    "published": "2026-12-04T16:00:26.225973+00:00"
+  },
+  {
+    "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg",
+    "published": "2026-12-04T16:00:28.538279+00:00"
+  },
+  {
+    "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg",
+    "published": "2026-12-04T16:00:30.786752+00:00"
+  },
+  {
+    "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+    "image": "",
+    "published": "2026-12-04T16:00:34.181622+00:00"
+  },
+  {
     "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
     "category": "CRYPTO",
     "source": "COINDESK.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/7eadb20499330ccb64b6eca785d5b05a2b430e2d-1506x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-12-03T10:30:20.479354+00:00"
-  },
-  {
-    "title": "JUST IN: Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-down-decrypt-style-gID_7.png",
-    "published": "2026-12-03T10:30:22.614720+00:00"
-  },
-  {
-    "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-    "image": "",
-    "published": "2026-12-03T10:30:25.297406+00:00"
-  },
-  {
-    "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-8x1m8LytApU-unsplash-scaled-e1796288948172.jpg",
-    "published": "2026-12-03T10:00:19.176673+00:00"
-  },
-  {
-    "title": "JUST IN: Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-    "category": "CRYPTO",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-20749866",
-    "published": "2026-12-03T10:00:21.512140+00:00"
   }
 ]
