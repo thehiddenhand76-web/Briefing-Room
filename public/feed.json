@@ -1,5 +1,29 @@
 [
   {
+    "title": "JUST IN: US economy loses 6,000 jobs in November ahead of Fed rate decision",
+    "category": "MACRO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90WCQNY4FP03NA18BA0DV80/us-unemployment-index-us-jobs.jpg",
+    "published": "2026-12-04T17:30:17.610710+00:00"
+  },
+  {
+    "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp",
+    "published": "2026-12-04T17:30:19.629217+00:00"
+  },
+  {
+    "title": "This hedge-fund manager says these two stocks could be the real AI play",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-58282125",
+    "published": "2026-12-04T17:30:21.770863+00:00"
+  },
+  {
     "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -934,29 +958,5 @@
     "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-61658293",
     "published": "2026-12-03T12:30:26.617788+00:00"
-  },
-  {
-    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-    "category": "CRYPTO",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-    "image": "",
-    "published": "2026-12-03T12:30:29.423410+00:00"
-  },
-  {
-    "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1bcd592f86f7d7dc8141a88b98e9022f6df8dc46-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-03T12:00:21.904291+00:00"
-  },
-  {
-    "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg",
-    "published": "2026-12-03T11:30:19.787414+00:00"
   }
 ]
