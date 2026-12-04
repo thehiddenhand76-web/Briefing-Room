@@ -1,5 +1,13 @@
 [
   {
+    "title": "JUST IN: World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+    "image": "",
+    "published": "2026-12-04T14:30:20.304548+00:00"
+  },
+  {
     "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
     "category": "MACRO",
     "source": "COINDESK.COM",
@@ -950,13 +958,5 @@
     "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XD0YY6KW7S94THPP0FV176/hi-will-googles-quantum-supremacy-break-bitcoin-in-2022-1280x853.webp",
     "published": "2026-12-03T09:00:29.195782+00:00"
-  },
-  {
-    "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/acf831401ea851c7551eb13183b3f53d9be886a8-7146x4766.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-03T07:30:17.672288+00:00"
   }
 ]
