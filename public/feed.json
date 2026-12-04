@@ -1,5 +1,21 @@
 [
   {
+    "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-04T06:30:18.481210+00:00"
+  },
+  {
+    "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2194779803.jpg",
+    "published": "2026-12-04T06:30:20.639199+00:00"
+  },
+  {
     "title": "Gavin Newsom wants ‘speed limits’ on AI. Can California set them?",
     "category": "POLITICS",
     "source": "POLITICO.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1339662679.jpg",
     "published": "2026-12-02T20:00:33.357690+00:00"
-  },
-  {
-    "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-489468026-scaled.jpg",
-    "published": "2026-12-02T19:30:21.756854+00:00"
-  },
-  {
-    "title": "JUST IN: Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bernie-sanders-gID_7.png",
-    "published": "2026-12-02T19:30:23.945954+00:00"
   }
 ]
