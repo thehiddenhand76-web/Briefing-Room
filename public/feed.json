@@ -1,5 +1,13 @@
 [
   {
+    "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
+    "published": "2026-12-04T17:00:23.275265+00:00"
+  },
+  {
     "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -950,13 +958,5 @@
     "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8XP9ZGCM1XMYFCJBNHSSHA1/hi-how-a-former-hacker-turned-ceo-believes-quantum-tech-could-quietly-break-bitcoin.jpg",
     "published": "2026-12-03T11:30:19.787414+00:00"
-  },
-  {
-    "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-Vitalik-Buterin-decrypt-style-decrypt-source-01-gID_7.png",
-    "published": "2026-12-03T11:30:22.081718+00:00"
   }
 ]
