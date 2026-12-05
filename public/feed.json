@@ -1,5 +1,13 @@
 [
   {
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "image": "",
+    "published": "2026-12-05T15:00:29.251631+00:00"
+  },
+  {
     "title": "Binance announces post-quantum upgrade for blockchain security",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -950,13 +958,5 @@
     "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-08704240",
     "published": "2026-12-03T21:00:30.286713+00:00"
-  },
-  {
-    "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-    "category": "POLITICS",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png",
-    "published": "2026-12-03T20:30:18.845578+00:00"
   }
 ]
