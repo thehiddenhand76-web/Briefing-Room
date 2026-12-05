@@ -1,5 +1,13 @@
 [
   {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "category": "CRYPTO",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "image": "",
+    "published": "2026-12-05T20:30:20.600829+00:00"
+  },
+  {
     "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -950,13 +958,5 @@
     "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg",
     "published": "2026-12-03T22:30:22.979101+00:00"
-  },
-  {
-    "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-    "image": "",
-    "published": "2026-12-03T22:00:21.135317+00:00"
   }
 ]
