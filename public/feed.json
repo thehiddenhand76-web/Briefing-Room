@@ -1,5 +1,29 @@
 [
   {
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg",
+    "published": "2026-12-05T14:30:26.486808+00:00"
+  },
+  {
+    "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
+    "published": "2026-12-05T14:30:28.943093+00:00"
+  },
+  {
+    "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+    "category": "POLITICS",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "image": "",
+    "published": "2026-12-05T14:30:31.971854+00:00"
+  },
+  {
     "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
     "category": "STOCKS",
     "source": "MARKETWATCH.COM",
@@ -934,29 +958,5 @@
     "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png",
     "published": "2026-12-03T20:30:18.845578+00:00"
-  },
-  {
-    "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287888150-1.jpg",
-    "published": "2026-12-03T20:30:21.047635+00:00"
-  },
-  {
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "image": "",
-    "published": "2026-12-03T20:30:24.429774+00:00"
-  },
-  {
-    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/decrypt-style-elon-musk-5-gID_7.png",
-    "published": "2026-12-03T20:00:17.688444+00:00"
   }
 ]
