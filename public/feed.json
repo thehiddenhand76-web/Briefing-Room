@@ -1,5 +1,13 @@
 [
   {
+    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/cfe2ef347863944795f81e69419784ac8b4b7f7d-1600x1162.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-06T17:00:18.581944+00:00"
+  },
+  {
     "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -950,13 +958,5 @@
     "link": "https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560",
     "image": "",
     "published": "2026-12-04T05:30:19.092033+00:00"
-  },
-  {
-    "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/e967c0a6b3495d0572d5a7ca83e35490a1e10f74-2048x1365.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-04T05:00:17.160697+00:00"
   }
 ]
