@@ -1,5 +1,13 @@
 [
   {
+    "title": "Apple could build an App Store for AI agents",
+    "category": "STOCKS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "image": "",
+    "published": "2026-12-06T19:30:18.394516+00:00"
+  },
+  {
     "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -950,13 +958,5 @@
     "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-12-04T06:30:18.481210+00:00"
-  },
-  {
-    "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2194779803.jpg",
-    "published": "2026-12-04T06:30:20.639199+00:00"
   }
 ]

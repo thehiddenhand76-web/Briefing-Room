@@ -4,7 +4,15 @@
     <title>The Briefing Room</title>
     <link>https://briefing-room-dtv.pages.dev</link>
     <description>Live Politics, Macro, Stocks &amp; Crypto Dispatches</description>
-    <lastBuildDate>Sun, 06 Dec 2026 19:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:30:20 +0000</lastBuildDate>
+    <item>
+      <title>Apple could build an App Store for AI agents</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</guid>
+      <category>STOCKS</category>
+      <description>Apple could build an App Store for AI agents — https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store (via THEVERGE.COM | #STOCKS)</description>
+      <pubDate>Sun, 06 Dec 2026 19:30:18 +0000</pubDate>
+    </item>
     <item>
       <title>Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds</title>
       <link>https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811</link>
@@ -248,14 +256,6 @@ Seventh caught swap (Nov 27, Nov 30, Dec 1, Dec 2 twice, Dec 3, Dec 5). The swap
       <category>CRYPTO</category>
       <description>Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper — https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper (via COINDESK.COM | #CRYPTO)</description>
       <pubDate>Sat, 05 Dec 2026 13:30:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI is changing the labor market — even if it’s not killing jobs</title>
-      <link>https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html</guid>
-      <category>MACRO</category>
-      <description>AI is changing the labor market — even if it’s not killing jobs — https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html (via CNBC.COM | #MACRO)</description>
-      <pubDate>Sat, 05 Dec 2026 13:30:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
