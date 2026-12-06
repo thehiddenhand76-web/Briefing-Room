@@ -1,5 +1,13 @@
 [
   {
+    "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-744942",
+    "published": "2026-12-06T12:30:18.516599+00:00"
+  },
+  {
     "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -950,13 +958,5 @@
     "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
     "image": "",
     "published": "2026-12-04T00:30:29.749647+00:00"
-  },
-  {
-    "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-42013429",
-    "published": "2026-12-03T23:30:17.449063+00:00"
   }
 ]
