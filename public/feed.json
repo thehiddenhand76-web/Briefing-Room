@@ -1,5 +1,21 @@
 [
   {
+    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-B1-decrypt-style-gID_7.png",
+    "published": "2026-12-06T16:30:19.369358+00:00"
+  },
+  {
+    "title": "YouTube is demonetizing AI music",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "image": "",
+    "published": "2026-12-06T16:30:23.139284+00:00"
+  },
+  {
     "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -942,21 +958,5 @@
     "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/e967c0a6b3495d0572d5a7ca83e35490a1e10f74-2048x1365.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-12-04T05:00:17.160697+00:00"
-  },
-  {
-    "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg",
-    "published": "2026-12-04T05:00:19.295260+00:00"
-  },
-  {
-    "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-    "category": "MACRO",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-    "image": "",
-    "published": "2026-12-04T05:00:21.860805+00:00"
   }
 ]
