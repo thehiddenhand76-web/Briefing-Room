@@ -1,5 +1,13 @@
 [
   {
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+    "category": "CRYPTO",
+    "source": "COINDESK.COM",
+    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "published": "2026-12-06T20:00:17.508579+00:00"
+  },
+  {
     "title": "Apple could build an App Store for AI agents",
     "category": "STOCKS",
     "source": "THEVERGE.COM",
@@ -950,13 +958,5 @@
     "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/791b6442838fa5ca5b92c6faaf69857fb6be9b1b-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-12-04T07:00:22.400658+00:00"
-  },
-  {
-    "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-04T06:30:18.481210+00:00"
   }
 ]
