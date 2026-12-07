@@ -1,5 +1,29 @@
 [
   {
+    "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+    "category": "CRYPTO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-99656145",
+    "published": "2026-12-07T12:30:22.095422+00:00"
+  },
+  {
+    "title": "Tesla’s stock slides as SpaceX merger talks are called off",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-99203827",
+    "published": "2026-12-07T12:30:24.092758+00:00"
+  },
+  {
+    "title": "Tesla and SpaceX give up on their mega merger",
+    "category": "STOCKS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
+    "image": "",
+    "published": "2026-12-07T12:30:26.729244+00:00"
+  },
+  {
     "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg",
     "published": "2026-12-04T13:30:16.837942+00:00"
-  },
-  {
-    "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-bitcoin-winter-gID_7.png",
-    "published": "2026-12-04T13:30:18.980823+00:00"
-  },
-  {
-    "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-05067605",
-    "published": "2026-12-04T13:30:21.038973+00:00"
-  },
-  {
-    "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss.jpg",
-    "published": "2026-12-04T13:00:20.431808+00:00"
   }
 ]
