@@ -1,5 +1,29 @@
 [
   {
+    "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/coinstash-australia-hh22RaX2vQs-unsplash-scaled.jpg",
+    "published": "2026-12-07T16:30:19.870969+00:00"
+  },
+  {
+    "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/11/tom-lee-fundstrat-decrypt-style-02-gID_7.jpg",
+    "published": "2026-12-07T16:30:22.339408+00:00"
+  },
+  {
+    "title": "JUST IN: Will the U.S. government shut down this week? Here are the odds.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-48576444",
+    "published": "2026-12-07T16:30:24.557376+00:00"
+  },
+  {
     "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -934,29 +958,5 @@
     "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
     "published": "2026-12-04T17:00:23.275265+00:00"
-  },
-  {
-    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg",
-    "published": "2026-12-04T16:30:17.654086+00:00"
-  },
-  {
-    "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-901806188-scaled.jpg",
-    "published": "2026-12-04T16:30:19.907131+00:00"
-  },
-  {
-    "title": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/ethlabs-interview-2.png",
-    "published": "2026-12-04T16:30:21.966551+00:00"
   }
 ]
