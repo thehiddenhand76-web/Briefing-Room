@@ -1,5 +1,29 @@
 [
   {
+    "title": "JUST IN: Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-23.png",
+    "published": "2026-12-07T15:00:22.297740+00:00"
+  },
+  {
+    "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/nsa-decrypt-style-02-gID_7.jpg",
+    "published": "2026-12-07T15:00:24.628786+00:00"
+  },
+  {
+    "title": "JUST IN: Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-79708872",
+    "published": "2026-12-07T15:00:26.896620+00:00"
+  },
+  {
     "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg",
     "published": "2026-12-04T16:00:30.786752+00:00"
-  },
-  {
-    "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-    "image": "",
-    "published": "2026-12-04T16:00:34.181622+00:00"
-  },
-  {
-    "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-04T15:30:18.620597+00:00"
-  },
-  {
-    "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-02343593",
-    "published": "2026-12-04T15:30:21.109972+00:00"
   }
 ]
