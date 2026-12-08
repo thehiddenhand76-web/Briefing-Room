@@ -1,5 +1,29 @@
 [
   {
+    "title": "JUST IN: It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-95491135",
+    "published": "2026-12-08T15:30:18.618585+00:00"
+  },
+  {
+    "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-67547078",
+    "published": "2026-12-08T15:30:20.719668+00:00"
+  },
+  {
+    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+    "image": "",
+    "published": "2026-12-08T15:30:23.436679+00:00"
+  },
+  {
     "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -934,29 +958,5 @@
     "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2235778540-scaled.jpg",
     "published": "2026-12-06T23:00:21.338191+00:00"
-  },
-  {
-    "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-57585409.jpg",
-    "published": "2026-12-06T22:00:21.264677+00:00"
-  },
-  {
-    "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-500445678-scaled.jpg",
-    "published": "2026-12-06T20:30:18.112742+00:00"
-  },
-  {
-    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-06T20:00:17.508579+00:00"
   }
 ]
