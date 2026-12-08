@@ -1,5 +1,21 @@
 [
   {
+    "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-26.png",
+    "published": "2026-12-08T15:00:23.521695+00:00"
+  },
+  {
+    "title": "Amazon’s testing delivery robots that will carry packages to your door",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+    "image": "",
+    "published": "2026-12-08T15:00:27.010272+00:00"
+  },
+  {
     "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -942,21 +958,5 @@
     "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/39aef47b93f60ebf7e668e371d51320693bb79e3-3364x1894.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-12-06T20:00:17.508579+00:00"
-  },
-  {
-    "title": "Apple could build an App Store for AI agents",
-    "category": "STOCKS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "image": "",
-    "published": "2026-12-06T19:30:18.394516+00:00"
-  },
-  {
-    "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1193481773.jpg",
-    "published": "2026-12-06T17:30:19.817269+00:00"
   }
 ]
