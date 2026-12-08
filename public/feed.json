@@ -1,5 +1,29 @@
 [
   {
+    "title": "JUST IN: SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg",
+    "published": "2026-12-08T16:26:28.329707+00:00"
+  },
+  {
+    "title": "JUST IN: SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211985198-scaled.jpg",
+    "published": "2026-12-08T16:26:30.376616+00:00"
+  },
+  {
+    "title": "‘I think she cruises’: AOC starts to clear the New York Senate field",
+    "category": "POLITICS",
+    "source": "POLITICO.COM",
+    "link": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479",
+    "image": "https://static.politico.com/a3/f8/cef9c8f140f4a6145c8c00a5c78a/u-s-congress-893-5.jpg",
+    "published": "2026-12-08T16:26:48.426863+00:00"
+  },
+  {
     "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2M5WQHM74XV1CTRDCQ9ZXS3/bitcoin-etf-4.jpg",
     "published": "2026-12-07T09:00:19.948764+00:00"
-  },
-  {
-    "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
-    "image": "",
-    "published": "2026-12-07T09:00:23.613515+00:00"
-  },
-  {
-    "title": "BN254 explained: What Ethereum’s warning means for crypto",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg",
-    "published": "2026-12-07T06:30:17.238082+00:00"
-  },
-  {
-    "title": "JUST IN: Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/bitcoin-crop-scaled.jpg",
-    "published": "2026-12-07T06:30:19.429293+00:00"
   }
 ]
