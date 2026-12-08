@@ -1,5 +1,29 @@
 [
   {
+    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99YYRTJQD1PDYQAF4TGXVBX/hi-quantum-computers-could-bring-lost-bitcoin-back-to-life-heres-how-2.jpg",
+    "published": "2026-12-08T05:30:15.667170+00:00"
+  },
+  {
+    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1570465903-594x594-1-e1796702766776.jpg",
+    "published": "2026-12-08T05:30:17.831859+00:00"
+  },
+  {
+    "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/bitcoin-computing-unsplash-crop-scaled.jpg",
+    "published": "2026-12-08T05:30:19.852674+00:00"
+  },
+  {
     "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-54949922",
     "published": "2026-12-05T00:00:25.334155+00:00"
-  },
-  {
-    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-    "image": "",
-    "published": "2026-12-05T00:00:28.581990+00:00"
-  },
-  {
-    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg",
-    "published": "2026-12-04T23:00:21.221899+00:00"
-  },
-  {
-    "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2156840624-scaled.jpg",
-    "published": "2026-12-04T23:00:23.323266+00:00"
   }
 ]

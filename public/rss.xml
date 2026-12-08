@@ -4,7 +4,31 @@
     <title>The Briefing Room</title>
     <link>https://briefing-room-dtv.pages.dev</link>
     <description>Live Politics, Macro, Stocks &amp; Crypto Dispatches</description>
-    <lastBuildDate>Tue, 08 Dec 2026 05:00:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:30:23 +0000</lastBuildDate>
+    <item>
+      <title>Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography</title>
+      <link>https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+      <category>CRYPTO</category>
+      <description>Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography — https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound (via COINTELEGRAPH.COM | #CRYPTO)</description>
+      <pubDate>Tue, 08 Dec 2026 05:30:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT</title>
+      <link>https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185</link>
+      <guid isPermaLink="true">https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185</guid>
+      <category>CRYPTO</category>
+      <description>Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT — https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185 (via THEBLOCK.CO | #CRYPTO)</description>
+      <pubDate>Tue, 08 Dec 2026 05:30:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts</title>
+      <link>https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186</link>
+      <guid isPermaLink="true">https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186</guid>
+      <category>CRYPTO</category>
+      <description>Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts — https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186 (via THEBLOCK.CO | #CRYPTO)</description>
+      <pubDate>Tue, 08 Dec 2026 05:30:19 +0000</pubDate>
+    </item>
     <item>
       <title>Tornado Cash bleeds $44M after Ethereum’s cryptography warning</title>
       <link>https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -220,30 +244,6 @@
       <category>STOCKS</category>
       <description>DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027 — https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118 (via THEBLOCK.CO | #STOCKS)</description>
       <pubDate>Mon, 07 Dec 2026 17:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy</title>
-      <link>https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115</link>
-      <guid isPermaLink="true">https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115</guid>
-      <category>CRYPTO</category>
-      <description>Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy — https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115 (via THEBLOCK.CO | #CRYPTO)</description>
-      <pubDate>Mon, 07 Dec 2026 17:00:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?</title>
-      <link>https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high</link>
-      <guid isPermaLink="true">https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high</guid>
-      <category>CRYPTO</category>
-      <description>Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over? — https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high (via DECRYPT.CO | #CRYPTO)</description>
-      <pubDate>Mon, 07 Dec 2026 17:00:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push</title>
-      <link>https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113</link>
-      <guid isPermaLink="true">https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113</guid>
-      <category>CRYPTO</category>
-      <description>BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push — https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113 (via THEBLOCK.CO | #CRYPTO)</description>
-      <pubDate>Mon, 07 Dec 2026 16:30:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
