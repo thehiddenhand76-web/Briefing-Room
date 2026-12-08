@@ -1,5 +1,13 @@
 [
   {
+    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "image": "",
+    "published": "2026-12-08T12:00:22.591733+00:00"
+  },
+  {
     "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -950,13 +958,5 @@
     "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
     "image": "",
     "published": "2026-12-05T16:00:29.667646+00:00"
-  },
-  {
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "image": "",
-    "published": "2026-12-05T15:00:29.251631+00:00"
   }
 ]
