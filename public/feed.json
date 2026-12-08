@@ -1,5 +1,29 @@
 [
   {
+    "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249797203-1.jpg",
+    "published": "2026-12-08T19:30:32.086000+00:00"
+  },
+  {
+    "title": "4 reasons why inflation may have peaked",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-54031027",
+    "published": "2026-12-08T19:30:49.397832+00:00"
+  },
+  {
+    "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+    "image": "",
+    "published": "2026-12-08T19:30:52.286047+00:00"
+  },
+  {
     "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -934,29 +958,5 @@
     "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9810JSDZFEW1RXBSKQH5JE2/bitcoin-labirynth.jpg",
     "published": "2026-12-07T13:30:20.251697+00:00"
-  },
-  {
-    "title": "JUST IN: Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809395-scaled-e1796646210210.jpg",
-    "published": "2026-12-07T13:30:22.461216+00:00"
-  },
-  {
-    "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-35358971",
-    "published": "2026-12-07T13:30:24.717290+00:00"
-  },
-  {
-    "title": "JUST IN: Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
-    "category": "MACRO",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-54768770",
-    "published": "2026-12-07T13:00:32.025272+00:00"
   }
 ]
