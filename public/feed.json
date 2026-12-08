@@ -1,5 +1,45 @@
 [
   {
+    "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png",
+    "published": "2026-12-08T10:30:22.342034+00:00"
+  },
+  {
+    "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg",
+    "published": "2026-12-08T10:30:24.607676+00:00"
+  },
+  {
+    "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-05506840",
+    "published": "2026-12-08T10:30:26.831939+00:00"
+  },
+  {
+    "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
+    "category": "CRYPTO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-81601931",
+    "published": "2026-12-08T10:30:29.118417+00:00"
+  },
+  {
+    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+    "image": "",
+    "published": "2026-12-08T10:30:31.633080+00:00"
+  },
+  {
     "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -918,45 +958,5 @@
     "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "published": "2026-12-05T13:30:14.475494+00:00"
-  },
-  {
-    "title": "AI is changing the labor market — even if it’s not killing jobs",
-    "category": "MACRO",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-    "image": "",
-    "published": "2026-12-05T13:30:17.178295+00:00"
-  },
-  {
-    "title": "JUST IN: Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-    "category": "MACRO",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-08560586",
-    "published": "2026-12-05T13:00:19.052860+00:00"
-  },
-  {
-    "title": "Solitaire is having a moment",
-    "category": "CRYPTO",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
-    "image": "",
-    "published": "2026-12-05T13:00:24.488272+00:00"
-  },
-  {
-    "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/ae67298326f644aa274bf9999ba37526e7377a80-2560x1920.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-05T09:30:15.849670+00:00"
-  },
-  {
-    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg",
-    "published": "2026-12-05T08:00:16.822099+00:00"
   }
 ]
