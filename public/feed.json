@@ -1,5 +1,21 @@
 [
   {
+    "title": "AOC’s Senate bid has the progressive left scrambling",
+    "category": "POLITICS",
+    "source": "POLITICO.COM",
+    "link": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440",
+    "image": "https://static.politico.com/51/17/8db3db154687bf350994b1177031/u-s-congress-164-2.jpg",
+    "published": "2026-12-08T21:30:34.973240+00:00"
+  },
+  {
+    "title": "Apple’s robot HomeView may launch next year",
+    "category": "STOCKS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+    "image": "",
+    "published": "2026-12-08T21:30:37.763513+00:00"
+  },
+  {
     "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-31454712",
     "published": "2026-12-07T15:57:07.729091+00:00"
-  },
-  {
-    "title": "JUST IN: The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-    "category": "STOCKS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
-    "image": "",
-    "published": "2026-12-07T15:57:10.709123+00:00"
-  },
-  {
-    "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
-    "category": "STOCKS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
-    "image": "",
-    "published": "2026-12-07T15:30:32.537767+00:00"
   }
 ]
