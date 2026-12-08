@@ -1,5 +1,29 @@
 [
   {
+    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+    "category": "MACRO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg",
+    "published": "2026-12-08T11:00:30.389771+00:00"
+  },
+  {
+    "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-24.png",
+    "published": "2026-12-08T11:00:32.386258+00:00"
+  },
+  {
+    "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/bitkey-bitcoin-wallet-jack-dorsey-block-decrypt-style-gID_7.jpg",
+    "published": "2026-12-08T11:00:34.502598+00:00"
+  },
+  {
     "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
     "published": "2026-12-05T14:30:28.943093+00:00"
-  },
-  {
-    "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
-    "category": "POLITICS",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-    "image": "",
-    "published": "2026-12-05T14:30:31.971854+00:00"
-  },
-  {
-    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-72859017",
-    "published": "2026-12-05T14:00:15.737568+00:00"
-  },
-  {
-    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-    "category": "CRYPTO",
-    "source": "COINDESK.COM",
-    "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "published": "2026-12-05T13:30:14.475494+00:00"
   }
 ]
