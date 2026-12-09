@@ -1,5 +1,29 @@
 [
   {
+    "title": "JUST IN: Crypto’s Quantum Selloff",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/INSTITUTIONAL-Article-cover-image-Free-metaphor-choice_Output_01_2026-12-09_17-01-16.png",
+    "published": "2026-12-09T17:30:15.283888+00:00"
+  },
+  {
+    "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/Chart4_red-gID_7.png",
+    "published": "2026-12-09T17:30:17.310035+00:00"
+  },
+  {
+    "title": "JUST IN: Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+    "category": "CRYPTO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-99053453",
+    "published": "2026-12-09T17:30:19.480131+00:00"
+  },
+  {
     "title": "JUST IN: Bitcoin reclaims $50K as markets await Fed rate decision",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/bitkey-bitcoin-wallet-jack-dorsey-block-decrypt-style-gID_7.jpg",
     "published": "2026-12-08T11:00:34.502598+00:00"
-  },
-  {
-    "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AFBT5PZP462XJZHNG33383/smaller-pink-suitcase.png",
-    "published": "2026-12-08T10:30:22.342034+00:00"
-  },
-  {
-    "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg",
-    "published": "2026-12-08T10:30:24.607676+00:00"
-  },
-  {
-    "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-05506840",
-    "published": "2026-12-08T10:30:26.831939+00:00"
   }
 ]
