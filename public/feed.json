@@ -1,5 +1,13 @@
 [
   {
+    "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gamestop-getty-crop.jpg",
+    "published": "2026-12-09T04:30:19.274328+00:00"
+  },
+  {
     "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -950,13 +958,5 @@
     "link": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
     "image": "",
     "published": "2026-12-07T18:00:30.730173+00:00"
-  },
-  {
-    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98NWD44PFFMBTSD7W9P0MH1/article-covers-159187-bitcoin-fomc-reaction-btc-price-new-76-5-k-record-1280x853.webp",
-    "published": "2026-12-07T17:30:20.984401+00:00"
   }
 ]
