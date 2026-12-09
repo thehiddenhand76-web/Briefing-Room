@@ -1,5 +1,37 @@
 [
   {
+    "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp",
+    "published": "2026-12-09T11:30:18.128345+00:00"
+  },
+  {
+    "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+    "category": "STOCKS",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1421433846-scaled-e1796813340334.jpg",
+    "published": "2026-12-09T11:30:20.471539+00:00"
+  },
+  {
+    "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-99465391",
+    "published": "2026-12-09T11:30:22.879234+00:00"
+  },
+  {
+    "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-97498503",
+    "published": "2026-12-09T11:30:25.001062+00:00"
+  },
+  {
     "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
     "category": "POLITICS",
     "source": "THEBLOCK.CO",
@@ -926,37 +958,5 @@
     "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-91630491.jpg",
     "published": "2026-12-07T21:00:31.528163+00:00"
-  },
-  {
-    "title": "JUST IN: Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/binance-decrypt-syle-01-gID_7.png",
-    "published": "2026-12-07T21:00:33.762690+00:00"
-  },
-  {
-    "title": "Kalshi asks Supreme Court to hold off on sports betting case",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png",
-    "published": "2026-12-07T20:30:18.379831+00:00"
-  },
-  {
-    "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98XC10P8CHR41FRRTE9HHGC/hi-dr-reichentals-digital-future-quantum-computing.png",
-    "published": "2026-12-07T20:30:20.452679+00:00"
-  },
-  {
-    "title": "Amazon’s Echo Time is back down to its Black Friday price",
-    "category": "STOCKS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-    "image": "",
-    "published": "2026-12-07T20:30:23.863538+00:00"
   }
 ]
