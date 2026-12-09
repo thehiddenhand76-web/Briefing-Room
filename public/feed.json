@@ -1,5 +1,13 @@
 [
   {
+    "title": "Google is rolling out its Gemini AI agent for work",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "image": "",
+    "published": "2026-12-09T14:43:37.866251+00:00"
+  },
+  {
     "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -950,13 +958,5 @@
     "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-images-VTKtPMDouBw-unsplash-scaled-e1796714244148.jpg",
     "published": "2026-12-08T08:00:23.634093+00:00"
-  },
-  {
-    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S2WWX28WTFRBM0ZT2S613A/magazineq-day-fact-check-all-21m-bitcoin-are-at-risk-to-quantum-computers.jpg",
-    "published": "2026-12-08T06:30:17.767764+00:00"
   }
 ]
