@@ -1,5 +1,37 @@
 [
   {
+    "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2266182785-594x594-1.jpg",
+    "published": "2026-12-09T22:30:20.791259+00:00"
+  },
+  {
+    "title": "JUST IN: Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-57494051",
+    "published": "2026-12-09T22:30:23.261300+00:00"
+  },
+  {
+    "title": "JUST IN: Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-02763550",
+    "published": "2026-12-09T22:30:25.285053+00:00"
+  },
+  {
+    "title": "JUST IN: Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+    "image": "",
+    "published": "2026-12-09T22:30:28.500597+00:00"
+  },
+  {
     "title": "JUST IN: AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
     "category": "MACRO",
     "source": "DECRYPT.CO",
@@ -926,37 +958,5 @@
     "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-95491135",
     "published": "2026-12-08T15:30:18.618585+00:00"
-  },
-  {
-    "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-67547078",
-    "published": "2026-12-08T15:30:20.719668+00:00"
-  },
-  {
-    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-    "category": "MACRO",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-    "image": "",
-    "published": "2026-12-08T15:30:23.436679+00:00"
-  },
-  {
-    "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-26.png",
-    "published": "2026-12-08T15:00:23.521695+00:00"
-  },
-  {
-    "title": "Amazon’s testing delivery robots that will carry packages to your door",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-    "image": "",
-    "published": "2026-12-08T15:00:27.010272+00:00"
   }
 ]
