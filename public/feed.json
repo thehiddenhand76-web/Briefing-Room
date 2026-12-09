@@ -1,5 +1,37 @@
 [
   {
+    "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2270534848-e1796840655576.jpg",
+    "published": "2026-12-09T20:00:25.319258+00:00"
+  },
+  {
+    "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/solana-decrypt-style-04-gID_7.png",
+    "published": "2026-12-09T20:00:27.549548+00:00"
+  },
+  {
+    "title": "Marco Rubio leaves door open for White House bid",
+    "category": "POLITICS",
+    "source": "POLITICO.COM",
+    "link": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151",
+    "image": "https://static.politico.com/6b/36/25d321f94709b1c19bc2ff60ebcb/https-delivery-gettyimages.com/downloads/2307285193",
+    "published": "2026-12-09T20:00:31.367854+00:00"
+  },
+  {
+    "title": "YouTube now shows different thumbnails to different people",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+    "image": "",
+    "published": "2026-12-09T20:00:34.230170+00:00"
+  },
+  {
     "title": "JUST IN: Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-22331859",
     "published": "2026-12-08T13:30:27.546200+00:00"
-  },
-  {
-    "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-604536",
-    "published": "2026-12-08T13:30:29.686392+00:00"
-  },
-  {
-    "title": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-42741583",
-    "published": "2026-12-08T13:30:32.647433+00:00"
-  },
-  {
-    "title": "The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-56630841",
-    "published": "2026-12-08T13:30:34.751074+00:00"
-  },
-  {
-    "title": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-63500950",
-    "published": "2026-12-08T13:30:37.271142+00:00"
   }
 ]
