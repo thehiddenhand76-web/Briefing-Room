@@ -1,5 +1,21 @@
 [
   {
+    "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
+    "published": "2026-12-10T20:00:19.192598+00:00"
+  },
+  {
+    "title": "The FCC has failed to whack DJI’s latest mole",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+    "image": "",
+    "published": "2026-12-10T20:00:22.235429+00:00"
+  },
+  {
     "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-99465391",
     "published": "2026-12-09T11:30:22.879234+00:00"
-  },
-  {
-    "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-97498503",
-    "published": "2026-12-09T11:30:25.001062+00:00"
-  },
-  {
-    "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
-    "category": "POLITICS",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/US-military-getty.jpg",
-    "published": "2026-12-09T11:00:20.590136+00:00"
   }
 ]
