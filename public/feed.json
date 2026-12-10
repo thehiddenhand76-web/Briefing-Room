@@ -1,5 +1,13 @@
 [
   {
+    "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/selway-sec.png",
+    "published": "2026-12-10T03:30:20.675019+00:00"
+  },
+  {
     "title": "JUST IN: Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -950,13 +958,5 @@
     "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg",
     "published": "2026-12-08T16:26:28.329707+00:00"
-  },
-  {
-    "title": "JUST IN: SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211985198-scaled.jpg",
-    "published": "2026-12-08T16:26:30.376616+00:00"
   }
 ]
