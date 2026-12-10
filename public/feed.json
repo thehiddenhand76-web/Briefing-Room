@@ -1,5 +1,37 @@
 [
   {
+    "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png",
+    "published": "2026-12-10T22:00:23.707076+00:00"
+  },
+  {
+    "title": "JUST IN: Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-17609213",
+    "published": "2026-12-10T22:00:26.485226+00:00"
+  },
+  {
+    "title": "Rep. Chris Deluzio privately says he plans to run for Fetterman’s Senate seat",
+    "category": "POLITICS",
+    "source": "POLITICO.COM",
+    "link": "https://www.politico.com/news/2026/12/10/chris-deluzio-fetterman-senate-seat-01205164",
+    "image": "https://static.politico.com/22/62/a6cebd7a4be2ae6af417e992f08f/https-delivery-gettyimages.com/downloads/2273757811",
+    "published": "2026-12-10T22:00:31.292014+00:00"
+  },
+  {
+    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "image": "",
+    "published": "2026-12-10T22:00:33.951220+00:00"
+  },
+  {
     "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
     "category": "STOCKS",
     "source": "DECRYPT.CO",
@@ -926,37 +958,5 @@
     "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/bitcoin-etf-decrypt-style-01-gID_7.jpg",
     "published": "2026-12-09T14:00:28.790150+00:00"
-  },
-  {
-    "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-    "category": "MACRO",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-29058987",
-    "published": "2026-12-09T14:00:30.924427+00:00"
-  },
-  {
-    "title": "AI anxiety and housing costs push young US adults toward speculation",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DCBWV25TAWB9GTEQZDVWPZ/first-2-days-of-unitize-crypto-conference-round-up.jpg",
-    "published": "2026-12-09T13:30:21.326995+00:00"
-  },
-  {
-    "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-30800174",
-    "published": "2026-12-09T13:30:24.016854+00:00"
-  },
-  {
-    "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
-    "category": "MACRO",
-    "source": "CNBC.COM",
-    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-    "image": "",
-    "published": "2026-12-09T13:30:26.474409+00:00"
   }
 ]
