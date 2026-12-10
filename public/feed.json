@@ -1,5 +1,29 @@
 [
   {
+    "title": "US bill targets anonymous access to foreign AI hacking tools",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg",
+    "published": "2026-12-10T12:30:21.444111+00:00"
+  },
+  {
+    "title": "JUST IN: One more Fed rate hike or three? Today’s inflation report could be the first test.",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-78257439",
+    "published": "2026-12-10T12:30:24.125197+00:00"
+  },
+  {
+    "title": "JUST IN: Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+    "image": "",
+    "published": "2026-12-10T12:30:26.790266+00:00"
+  },
+  {
     "title": "JUST IN: Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-05473425",
     "published": "2026-12-08T19:00:36.994641+00:00"
-  },
-  {
-    "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2217420925.jpg",
-    "published": "2026-12-08T18:30:22.070390+00:00"
-  },
-  {
-    "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/image-21-gID_7.png",
-    "published": "2026-12-08T18:30:24.161339+00:00"
-  },
-  {
-    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-    "category": "CRYPTO",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-    "image": "",
-    "published": "2026-12-08T18:30:26.532964+00:00"
   }
 ]
