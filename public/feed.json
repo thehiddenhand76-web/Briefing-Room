@@ -1,5 +1,29 @@
 [
   {
+    "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/upbit-bitcoin.png",
+    "published": "2026-12-10T11:00:22.537313+00:00"
+  },
+  {
+    "title": "JUST IN: Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+    "category": "STOCKS",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg",
+    "published": "2026-12-10T11:00:24.565047+00:00"
+  },
+  {
+    "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-31756152",
+    "published": "2026-12-10T11:00:26.817606+00:00"
+  },
+  {
     "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
     "category": "STOCKS",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-82187961",
     "published": "2026-12-08T18:00:40.042690+00:00"
-  },
-  {
-    "title": "Canva’s new AI agent can design across its entire platform",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "image": "",
-    "published": "2026-12-08T18:00:44.336128+00:00"
-  },
-  {
-    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
-    "image": "",
-    "published": "2026-12-08T18:00:46.442453+00:00"
-  },
-  {
-    "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp",
-    "published": "2026-12-08T17:30:18.524065+00:00"
   }
 ]
