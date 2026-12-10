@@ -1,5 +1,13 @@
 [
   {
+    "title": "Vance praises Joe Gruters amid RNC chair fight",
+    "category": "POLITICS",
+    "source": "POLITICO.COM",
+    "link": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
+    "image": "https://static.politico.com/d9/2d/2355d9904b7a9017a71b1b71a050/https-delivery-gettyimages.com/downloads/2307219099",
+    "published": "2026-12-10T00:30:37.880847+00:00"
+  },
+  {
     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
     "category": "POLITICS",
     "source": "THEVERGE.COM",
@@ -950,13 +958,5 @@
     "link": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479",
     "image": "https://static.politico.com/a3/f8/cef9c8f140f4a6145c8c00a5c78a/u-s-congress-893-5.jpg",
     "published": "2026-12-08T16:26:48.426863+00:00"
-  },
-  {
-    "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B0WJVKJ4TVGKKRKMW3A7VZ/magazineq-day-bitcoin-faces-6-massive-problems-upgrading-to-post-quantum.jpg",
-    "published": "2026-12-08T16:00:22.834872+00:00"
   }
 ]
