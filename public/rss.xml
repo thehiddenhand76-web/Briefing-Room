@@ -4,7 +4,15 @@
     <title>The Briefing Room</title>
     <link>https://briefing-room-dtv.pages.dev</link>
     <description>Live Politics, Macro, Stocks &amp; Crypto Dispatches</description>
-    <lastBuildDate>Wed, 09 Dec 2026 23:30:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:26 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</guid>
+      <category>POLITICS</category>
+      <description>OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others — https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations (via THEVERGE.COM | #POLITICS)</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:24 +0000</pubDate>
+    </item>
     <item>
       <title>Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’</title>
       <link>https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories</link>
@@ -236,14 +244,6 @@
       <category>POLITICS</category>
       <description>Prediction markets, digital dollar face new curbs in Senate defense bill — https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound (via COINTELEGRAPH.COM | #POLITICS)</description>
       <pubDate>Wed, 09 Dec 2026 18:30:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter</title>
-      <link>https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter</link>
-      <guid isPermaLink="true">https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter</guid>
-      <category>CRYPTO</category>
-      <description>AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter — https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter (via DECRYPT.CO | #CRYPTO)</description>
-      <pubDate>Wed, 09 Dec 2026 18:30:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
