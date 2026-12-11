@@ -1,5 +1,21 @@
 [
   {
+    "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-917888596.jpg",
+    "published": "2026-12-11T13:30:24.067173+00:00"
+  },
+  {
+    "title": "Meta’s Muse Charm is a little too cute",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+    "image": "",
+    "published": "2026-12-11T13:30:27.385938+00:00"
+  },
+  {
     "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -942,21 +958,5 @@
     "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2212002201-594x594-2.jpg",
     "published": "2026-12-09T19:00:24.664859+00:00"
-  },
-  {
-    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-    "category": "POLITICS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-57403022",
-    "published": "2026-12-09T19:00:26.988256+00:00"
-  },
-  {
-    "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-    "category": "POLITICS",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png",
-    "published": "2026-12-09T18:30:18.092135+00:00"
   }
 ]

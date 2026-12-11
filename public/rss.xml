@@ -4,7 +4,23 @@
     <title>The Briefing Room</title>
     <link>https://briefing-room-dtv.pages.dev</link>
     <description>Live Politics, Macro, Stocks &amp; Crypto Dispatches</description>
-    <lastBuildDate>Fri, 11 Dec 2026 13:00:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:30:29 +0000</lastBuildDate>
+    <item>
+      <title>Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today</title>
+      <link>https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711</link>
+      <guid isPermaLink="true">https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711</guid>
+      <category>CRYPTO</category>
+      <description>Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today — https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711 (via THEBLOCK.CO | #CRYPTO)</description>
+      <pubDate>Fri, 11 Dec 2026 13:30:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta’s Muse Charm is a little too cute</title>
+      <link>https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review</guid>
+      <category>POLITICS</category>
+      <description>Meta’s Muse Charm is a little too cute — https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review (via THEVERGE.COM | #POLITICS)</description>
+      <pubDate>Fri, 11 Dec 2026 13:30:27 +0000</pubDate>
+    </item>
     <item>
       <title>Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears</title>
       <link>https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears</link>
@@ -228,22 +244,6 @@
       <category>POLITICS</category>
       <description>Rep. Chris Deluzio privately says he plans to run for Fetterman’s Senate seat — https://www.politico.com/news/2026/12/10/chris-deluzio-fetterman-senate-seat-01205164 (via POLITICO.COM | #POLITICS)</description>
       <pubDate>Thu, 10 Dec 2026 22:00:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude</title>
-      <link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</guid>
-      <category>POLITICS</category>
-      <description>The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude — https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants (via THEVERGE.COM | #POLITICS)</description>
-      <pubDate>Thu, 10 Dec 2026 22:00:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China</title>
-      <link>https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china</link>
-      <guid isPermaLink="true">https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china</guid>
-      <category>STOCKS</category>
-      <description>Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China — https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china (via DECRYPT.CO | #STOCKS)</description>
-      <pubDate>Thu, 10 Dec 2026 21:30:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
