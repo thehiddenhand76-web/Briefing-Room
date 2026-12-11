@@ -1,5 +1,29 @@
 [
   {
+    "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-shutterstock-gID_7.png",
+    "published": "2026-12-11T13:00:27.595090+00:00"
+  },
+  {
+    "title": "JUST IN: A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-93427918",
+    "published": "2026-12-11T13:00:29.806754+00:00"
+  },
+  {
+    "title": "Elizabeth Warren is sharpening her knives for AI industry",
+    "category": "CRYPTO",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "image": "",
+    "published": "2026-12-11T13:00:32.521349+00:00"
+  },
+  {
     "title": "Ledger says Bitcoin Taproot flaw was patched in November",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DW2QM7XH5YRERQDCZGFFHH/top-10-congresspeople-involved-in-crypto-cbdc-2.png",
     "published": "2026-12-09T18:30:18.092135+00:00"
-  },
-  {
-    "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/03/ai-agents-decrypt-style-gID_7.jpg",
-    "published": "2026-12-09T18:30:20.470656+00:00"
-  },
-  {
-    "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-41499797",
-    "published": "2026-12-09T18:30:22.956707+00:00"
-  },
-  {
-    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-    "category": "CRYPTO",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-    "image": "",
-    "published": "2026-12-09T18:30:26.634005+00:00"
   }
 ]
