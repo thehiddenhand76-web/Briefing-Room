@@ -1,5 +1,21 @@
 [
   {
+    "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-30592843",
+    "published": "2026-12-11T23:30:20.852535+00:00"
+  },
+  {
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "image": "",
+    "published": "2026-12-11T23:30:23.642307+00:00"
+  },
+  {
     "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
     "category": "MACRO",
     "source": "MARKETWATCH.COM",
@@ -942,21 +958,5 @@
     "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg",
     "published": "2026-12-10T01:30:24.940214+00:00"
-  },
-  {
-    "title": "Vance praises Joe Gruters amid RNC chair fight",
-    "category": "POLITICS",
-    "source": "POLITICO.COM",
-    "link": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
-    "image": "https://static.politico.com/d9/2d/2355d9904b7a9017a71b1b71a050/https-delivery-gettyimages.com/downloads/2307219099",
-    "published": "2026-12-10T00:30:37.880847+00:00"
-  },
-  {
-    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-    "image": "",
-    "published": "2026-12-10T00:00:24.162551+00:00"
   }
 ]
