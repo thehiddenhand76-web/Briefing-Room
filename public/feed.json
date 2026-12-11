@@ -1,5 +1,29 @@
 [
   {
+    "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png",
+    "published": "2026-12-11T12:00:26.320211+00:00"
+  },
+  {
+    "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165824-scaled.jpg",
+    "published": "2026-12-11T12:00:28.398681+00:00"
+  },
+  {
+    "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/05/decrypt-style-bitcoin-atm-cropped-gID_7.png",
+    "published": "2026-12-11T12:00:30.445211+00:00"
+  },
+  {
     "title": "THORChain proposal offers nodes a way to turn away illicit funds",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
     "image": "",
     "published": "2026-12-09T18:30:26.634005+00:00"
-  },
-  {
-    "title": "Kodak brings back microfilm as a backup against digital data loss",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
-    "image": "",
-    "published": "2026-12-09T18:30:28.795271+00:00"
-  },
-  {
-    "title": "Polymarket says gambling on anything is a First Amendment right",
-    "category": "CRYPTO",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
-    "image": "",
-    "published": "2026-12-09T18:30:30.944173+00:00"
-  },
-  {
-    "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
-    "image": "",
-    "published": "2026-12-09T18:30:33.104981+00:00"
   }
 ]
