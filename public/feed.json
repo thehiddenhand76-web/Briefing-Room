@@ -1,5 +1,13 @@
 [
   {
+    "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg",
+    "published": "2026-12-11T11:30:17.696886+00:00"
+  },
+  {
     "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -950,13 +958,5 @@
     "link": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
     "image": "",
     "published": "2026-12-09T18:30:33.104981+00:00"
-  },
-  {
-    "title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
-    "published": "2026-12-09T18:00:18.591262+00:00"
   }
 ]
