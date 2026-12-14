@@ -1,5 +1,37 @@
 [
   {
+    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg",
+    "published": "2026-12-14T18:00:19.500984+00:00"
+  },
+  {
+    "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1491619295-scaled.jpg",
+    "published": "2026-12-14T18:00:21.532229+00:00"
+  },
+  {
+    "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/trezor-safe-7-decrypt-style-gID_7.jpg",
+    "published": "2026-12-14T18:00:23.573467+00:00"
+  },
+  {
+    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+    "category": "STOCKS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "image": "",
+    "published": "2026-12-14T18:00:26.711746+00:00"
+  },
+  {
     "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -926,37 +958,5 @@
     "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-92942948",
     "published": "2026-12-10T21:04:43.725821+00:00"
-  },
-  {
-    "title": "Ethereum considers consensus overhaul in race against quantum threats",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png",
-    "published": "2026-12-10T21:00:18.949072+00:00"
-  },
-  {
-    "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2153695902-scaled.jpg",
-    "published": "2026-12-10T21:00:20.998892+00:00"
-  },
-  {
-    "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-    "category": "POLITICS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-85694323",
-    "published": "2026-12-10T20:30:19.045091+00:00"
-  },
-  {
-    "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-    "published": "2026-12-10T20:00:19.192598+00:00"
   }
 ]
