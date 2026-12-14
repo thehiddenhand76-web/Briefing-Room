@@ -1,5 +1,37 @@
 [
   {
+    "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-84266564-scaled.jpg",
+    "published": "2026-12-14T17:30:17.554930+00:00"
+  },
+  {
+    "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/joe-lubin-consensys-decrypt-style-gID_7.jpg",
+    "published": "2026-12-14T17:30:19.682867+00:00"
+  },
+  {
+    "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png",
+    "published": "2026-12-14T17:30:21.707495+00:00"
+  },
+  {
+    "title": "Gemini AI is getting a Muse-like agentic makeover",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "image": "",
+    "published": "2026-12-14T17:30:25.283585+00:00"
+  },
+  {
     "title": "JUST IN: Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -926,37 +958,5 @@
     "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
     "published": "2026-12-10T20:00:19.192598+00:00"
-  },
-  {
-    "title": "The FCC has failed to whack DJI’s latest mole",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-    "image": "",
-    "published": "2026-12-10T20:00:22.235429+00:00"
-  },
-  {
-    "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M71XK0AKCR5VV61ST5J6AGKW/cold-wallet-1.jpg",
-    "published": "2026-12-10T19:30:19.918110+00:00"
-  },
-  {
-    "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png",
-    "published": "2026-12-10T19:30:22.166822+00:00"
-  },
-  {
-    "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-17828643",
-    "published": "2026-12-10T19:30:24.437517+00:00"
   }
 ]
