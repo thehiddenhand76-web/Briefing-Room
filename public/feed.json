@@ -1,5 +1,29 @@
 [
   {
+    "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/a-chosen-soul-sL9llkuM4V4-unsplash-scaled.jpg",
+    "published": "2026-12-14T10:30:23.871025+00:00"
+  },
+  {
+    "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-75916893",
+    "published": "2026-12-14T10:30:26.184572+00:00"
+  },
+  {
+    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+    "image": "",
+    "published": "2026-12-14T10:30:28.583991+00:00"
+  },
+  {
     "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
     "image": "",
     "published": "2026-12-10T15:30:26.065255+00:00"
-  },
-  {
-    "title": "JUST IN: Morning Minute: The Fed Hikes, Provides Forward Guidance",
-    "category": "MACRO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/federal-reserve-decrypt-style-02-gID_7.jpg",
-    "published": "2026-12-10T14:30:22.655910+00:00"
-  },
-  {
-    "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/bitcoin-decrypt-style-town-gID_7.png",
-    "published": "2026-12-10T14:30:24.750645+00:00"
-  },
-  {
-    "title": "I wore Google’s trendy new AI glasses for a week",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-    "image": "",
-    "published": "2026-12-10T14:30:28.338753+00:00"
   }
 ]
