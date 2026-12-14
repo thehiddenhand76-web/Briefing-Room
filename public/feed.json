@@ -1,5 +1,29 @@
 [
   {
+    "title": "JUST IN: Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-66911073",
+    "published": "2026-12-14T22:00:23.606098+00:00"
+  },
+  {
+    "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-49193114",
+    "published": "2026-12-14T22:00:25.775486+00:00"
+  },
+  {
+    "title": "Kodiak launches daily driverless freight runs in Texas",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+    "image": "",
+    "published": "2026-12-14T22:00:28.718412+00:00"
+  },
+  {
     "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -934,29 +958,5 @@
     "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9H60SEGP3AST1KRE2AGQ78M/hi-ledger-nano-s-plus-review-unlocking-features-security-and-performance.jpg",
     "published": "2026-12-11T00:30:22.523624+00:00"
-  },
-  {
-    "title": "The Game Awards 2026: All the biggest news and trailers",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-    "image": "",
-    "published": "2026-12-11T00:30:25.907048+00:00"
-  },
-  {
-    "title": "JUST IN: Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-    "category": "POLITICS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-09101495",
-    "published": "2026-12-11T00:00:20.202822+00:00"
-  },
-  {
-    "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GXB40S9RR65WKX7XN6S5HY/singapore-marina-bay-asia.png",
-    "published": "2026-12-10T23:30:16.878701+00:00"
   }
 ]
