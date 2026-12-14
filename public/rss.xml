@@ -4,7 +4,31 @@
     <title>The Briefing Room</title>
     <link>https://briefing-room-dtv.pages.dev</link>
     <description>Live Politics, Macro, Stocks &amp; Crypto Dispatches</description>
-    <lastBuildDate>Mon, 14 Dec 2026 10:30:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:00:29 +0000</lastBuildDate>
+    <item>
+      <title>Bitwise lines up 10 crypto ETPs for Italy’s retail market</title>
+      <link>https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+      <category>CRYPTO</category>
+      <description>Bitwise lines up 10 crypto ETPs for Italy’s retail market — https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound (via COINTELEGRAPH.COM | #CRYPTO)</description>
+      <pubDate>Mon, 14 Dec 2026 11:00:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>India’s retail inflation jumps to 6.17% in November, undershooting forecasts</title>
+      <link>https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html</link>
+      <guid isPermaLink="true">https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html</guid>
+      <category>MACRO</category>
+      <description>India’s retail inflation jumps to 6.17% in November, undershooting forecasts — https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html (via CNBC.COM | #MACRO)</description>
+      <pubDate>Mon, 14 Dec 2026 11:00:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump takes the G20 stage</title>
+      <link>https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957</link>
+      <guid isPermaLink="true">https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957</guid>
+      <category>POLITICS</category>
+      <description>Trump takes the G20 stage — https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957 (via POLITICO.COM | #POLITICS)</description>
+      <pubDate>Mon, 14 Dec 2026 11:00:27 +0000</pubDate>
+    </item>
     <item>
       <title>Etherscan says attackers exploited two Microsoft flaws on some of its servers</title>
       <link>https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127</link>
@@ -220,30 +244,6 @@
       <category>CRYPTO</category>
       <description>Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report — https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound (via COINTELEGRAPH.COM | #CRYPTO)</description>
       <pubDate>Sat, 12 Dec 2026 09:30:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more</title>
-      <link>https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016</link>
-      <guid isPermaLink="true">https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016</guid>
-      <category>CRYPTO</category>
-      <description>Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more — https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016 (via THEBLOCK.CO | #CRYPTO)</description>
-      <pubDate>Sat, 12 Dec 2026 06:00:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff</title>
-      <link>https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories</link>
-      <guid isPermaLink="true">https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories</guid>
-      <category>STOCKS</category>
-      <description>Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff — https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories (via MARKETWATCH.COM | #STOCKS)</description>
-      <pubDate>Fri, 11 Dec 2026 23:30:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
-      <category>POLITICS</category>
-      <description>Google’s SynthID Detector is checking for C2PA metadata now — https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video (via THEVERGE.COM | #POLITICS)</description>
-      <pubDate>Fri, 11 Dec 2026 23:30:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
