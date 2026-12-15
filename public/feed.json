@@ -1,5 +1,13 @@
 [
   {
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "image": "",
+    "published": "2026-12-15T21:30:17.895236+00:00"
+  },
+  {
     "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
     "category": "STOCKS",
     "source": "DECRYPT.CO",
@@ -950,13 +958,5 @@
     "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg",
     "published": "2026-12-13T07:30:27.673480+00:00"
-  },
-  {
-    "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2232628936-scaled.jpg",
-    "published": "2026-12-12T21:30:16.983420+00:00"
   }
 ]

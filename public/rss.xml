@@ -4,7 +4,15 @@
     <title>The Briefing Room</title>
     <link>https://briefing-room-dtv.pages.dev</link>
     <description>Live Politics, Macro, Stocks &amp; Crypto Dispatches</description>
-    <lastBuildDate>Tue, 15 Dec 2026 21:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:30:19 +0000</lastBuildDate>
+    <item>
+      <title>The New York Times reaches AI licensing deal with Google</title>
+      <link>https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</guid>
+      <category>POLITICS</category>
+      <description>The New York Times reaches AI licensing deal with Google — https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal (via THEVERGE.COM | #POLITICS)</description>
+      <pubDate>Tue, 15 Dec 2026 21:30:17 +0000</pubDate>
+    </item>
     <item>
       <title>Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell</title>
       <link>https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips</link>
@@ -236,14 +244,6 @@
       <category>STOCKS</category>
       <description>Tesla gets the green light for FSD rollout in Europe — https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout (via THEVERGE.COM | #STOCKS)</description>
       <pubDate>Tue, 15 Dec 2026 15:00:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>The economy isn&#x27;t doing Main Street many favors</title>
-      <link>https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html</guid>
-      <category>MACRO</category>
-      <description>The economy isn&#x27;t doing Main Street many favors — https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html (via CNBC.COM | #MACRO)</description>
-      <pubDate>Tue, 15 Dec 2026 14:30:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
