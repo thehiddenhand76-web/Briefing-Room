@@ -1,5 +1,37 @@
 [
   {
+    "title": "JUST IN: Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238606977-scaled.jpg",
+    "published": "2026-12-15T12:30:20.056879+00:00"
+  },
+  {
+    "title": "JUST IN: Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-09631159",
+    "published": "2026-12-15T12:30:22.361072+00:00"
+  },
+  {
+    "title": "JUST IN: Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-66520235",
+    "published": "2026-12-15T12:30:24.509578+00:00"
+  },
+  {
+    "title": "In 2026, AI entertainment was still too sloppy for its own good",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "image": "",
+    "published": "2026-12-15T12:30:27.435047+00:00"
+  },
+  {
     "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
     "category": "CRYPTO",
     "source": "DECRYPT.CO",
@@ -926,37 +958,5 @@
     "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-00232356",
     "published": "2026-12-11T14:30:28.662878+00:00"
-  },
-  {
-    "title": "Inside Texas’ AI data center boom: 286 projects and zero customers",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-43525514",
-    "published": "2026-12-11T14:00:21.205190+00:00"
-  },
-  {
-    "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-917888596.jpg",
-    "published": "2026-12-11T13:30:24.067173+00:00"
-  },
-  {
-    "title": "Meta’s Muse Charm is a little too cute",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-    "image": "",
-    "published": "2026-12-11T13:30:27.385938+00:00"
-  },
-  {
-    "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-shutterstock-gID_7.png",
-    "published": "2026-12-11T13:00:27.595090+00:00"
   }
 ]
