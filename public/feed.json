@@ -1,5 +1,21 @@
 [
   {
+    "title": "The economy isn't doing Main Street many favors",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+    "image": "",
+    "published": "2026-12-15T14:30:17.308829+00:00"
+  },
+  {
+    "title": "Apple begins shipping Mac Minis assembled in Houston",
+    "category": "STOCKS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+    "image": "",
+    "published": "2026-12-15T14:30:19.831556+00:00"
+  },
+  {
     "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-72496932",
     "published": "2026-12-11T17:30:25.533289+00:00"
-  },
-  {
-    "title": "Millions of Anthropic shares are set to land in ‘Trump accounts,’ following SpaceX’s lead",
-    "category": "POLITICS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-62665344",
-    "published": "2026-12-11T17:30:27.494551+00:00"
-  },
-  {
-    "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-    "image": "",
-    "published": "2026-12-11T17:30:30.523956+00:00"
   }
 ]
