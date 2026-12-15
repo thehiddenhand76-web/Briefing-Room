@@ -1,5 +1,37 @@
 [
   {
+    "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg",
+    "published": "2026-12-15T18:30:19.890612+00:00"
+  },
+  {
+    "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1Y8ZNSF5WMPGFQ1661WSGAG/hi-why-bitcoin-treasury-stocks-fall-faster-than-the-assets-they-hold-2.jpg",
+    "published": "2026-12-15T18:30:21.994512+00:00"
+  },
+  {
+    "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png",
+    "published": "2026-12-15T18:30:24.320900+00:00"
+  },
+  {
+    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "image": "",
+    "published": "2026-12-15T18:30:27.870069+00:00"
+  },
+  {
     "title": "Google Cloud shuts down blockchain node services amid institutional push",
     "category": "STOCKS",
     "source": "COINTELEGRAPH.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
     "image": "",
     "published": "2026-12-12T12:00:24.264277+00:00"
-  },
-  {
-    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg",
-    "published": "2026-12-12T09:30:19.290206+00:00"
-  },
-  {
-    "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297808052-3.jpg",
-    "published": "2026-12-12T06:00:26.054382+00:00"
-  },
-  {
-    "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-30592843",
-    "published": "2026-12-11T23:30:20.852535+00:00"
-  },
-  {
-    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-    "image": "",
-    "published": "2026-12-11T23:30:23.642307+00:00"
   }
 ]
