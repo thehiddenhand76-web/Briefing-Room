@@ -1,5 +1,29 @@
 [
   {
+    "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+    "category": "STOCKS",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249757135-scaled.jpg",
+    "published": "2026-12-15T16:00:19.692498+00:00"
+  },
+  {
+    "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg",
+    "published": "2026-12-15T16:00:21.905876+00:00"
+  },
+  {
+    "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-13157859",
+    "published": "2026-12-15T16:00:24.145126+00:00"
+  },
+  {
     "title": "JUST IN: Bank of England keeps £40 billion cap in final UK stablecoin framework",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -934,29 +958,5 @@
     "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
     "image": "",
     "published": "2026-12-11T18:30:20.326712+00:00"
-  },
-  {
-    "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-    "category": "STOCKS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-    "image": "",
-    "published": "2026-12-11T18:30:22.288692+00:00"
-  },
-  {
-    "title": "JUST IN: Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
-    "image": "",
-    "published": "2026-12-11T18:30:24.222906+00:00"
-  },
-  {
-    "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp",
-    "published": "2026-12-11T18:00:23.026471+00:00"
   }
 ]
