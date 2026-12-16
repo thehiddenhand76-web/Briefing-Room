@@ -1,5 +1,61 @@
 [
   {
+    "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg",
+    "published": "2026-12-16T13:30:20.332825+00:00"
+  },
+  {
+    "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg",
+    "published": "2026-12-16T13:30:22.486280+00:00"
+  },
+  {
+    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+    "category": "STOCKS",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png",
+    "published": "2026-12-16T13:30:24.765603+00:00"
+  },
+  {
+    "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-04987659",
+    "published": "2026-12-16T13:30:26.983071+00:00"
+  },
+  {
+    "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+    "category": "POLITICS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-21328629",
+    "published": "2026-12-16T13:30:29.132206+00:00"
+  },
+  {
+    "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+    "image": "",
+    "published": "2026-12-16T13:30:31.972257+00:00"
+  },
+  {
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "image": "",
+    "published": "2026-12-16T13:30:34.086281+00:00"
+  },
+  {
     "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -902,61 +958,5 @@
     "link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302328486-scaled.jpg",
     "published": "2026-12-14T13:30:22.589181+00:00"
-  },
-  {
-    "title": "Morning Minute: Washington Turns AI on the Hackers",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png",
-    "published": "2026-12-14T13:30:25.076545+00:00"
-  },
-  {
-    "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-42812753",
-    "published": "2026-12-14T12:30:22.326260+00:00"
-  },
-  {
-    "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png",
-    "published": "2026-12-14T11:51:34.932037+00:00"
-  },
-  {
-    "title": "JUST IN: Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-88805157",
-    "published": "2026-12-14T11:30:19.716396+00:00"
-  },
-  {
-    "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-78843152",
-    "published": "2026-12-14T11:30:21.789532+00:00"
-  },
-  {
-    "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-55802530",
-    "published": "2026-12-14T11:30:23.807785+00:00"
-  },
-  {
-    "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T2K179QC25RRN0T0DSXX77/italy-flag-bitwise.png",
-    "published": "2026-12-14T11:00:22.437574+00:00"
   }
 ]
