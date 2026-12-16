@@ -1,5 +1,13 @@
 [
   {
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "image": "",
+    "published": "2026-12-16T12:30:17.873655+00:00"
+  },
+  {
     "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -950,13 +958,5 @@
     "link": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957",
     "image": "",
     "published": "2026-12-14T11:00:27.660562+00:00"
-  },
-  {
-    "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/a-chosen-soul-sL9llkuM4V4-unsplash-scaled.jpg",
-    "published": "2026-12-14T10:30:23.871025+00:00"
   }
 ]
