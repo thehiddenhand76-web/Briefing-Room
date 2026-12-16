@@ -1,5 +1,61 @@
 [
   {
+    "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png",
+    "published": "2026-12-16T18:30:16.376583+00:00"
+  },
+  {
+    "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238502627-scaled.jpg",
+    "published": "2026-12-16T18:30:18.427785+00:00"
+  },
+  {
+    "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg",
+    "published": "2026-12-16T18:30:20.426086+00:00"
+  },
+  {
+    "title": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
+    "category": "CRYPTO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-00946355",
+    "published": "2026-12-16T18:30:22.525911+00:00"
+  },
+  {
+    "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-65199147",
+    "published": "2026-12-16T18:30:24.523591+00:00"
+  },
+  {
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "image": "",
+    "published": "2026-12-16T18:30:27.162465+00:00"
+  },
+  {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "image": "",
+    "published": "2026-12-16T18:30:29.096537+00:00"
+  },
+  {
     "title": "JUST IN: Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
     "category": "MACRO",
     "source": "CNBC.COM",
@@ -902,61 +958,5 @@
     "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2026/10/tom-lee-decrypt-style-04-gID_7.jpg",
     "published": "2026-12-14T20:00:22.863720+00:00"
-  },
-  {
-    "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-17205070",
-    "published": "2026-12-14T20:00:25.033825+00:00"
-  },
-  {
-    "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-98816110",
-    "published": "2026-12-14T19:30:31.509547+00:00"
-  },
-  {
-    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-    "image": "",
-    "published": "2026-12-14T19:30:34.922122+00:00"
-  },
-  {
-    "title": "Apple’s iOS 27.3 update expands Siri AI",
-    "category": "STOCKS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-    "image": "",
-    "published": "2026-12-14T19:00:21.996011+00:00"
-  },
-  {
-    "title": "Apple is delaying Siri Recap and Live Rewind",
-    "category": "STOCKS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-    "image": "",
-    "published": "2026-12-14T18:30:20.963934+00:00"
-  },
-  {
-    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg",
-    "published": "2026-12-14T18:00:19.500984+00:00"
-  },
-  {
-    "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1491619295-scaled.jpg",
-    "published": "2026-12-14T18:00:21.532229+00:00"
   }
 ]
