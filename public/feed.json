@@ -1,5 +1,29 @@
 [
   {
+    "title": "JUST IN: Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-32829598",
+    "published": "2026-12-16T17:00:19.927441+00:00"
+  },
+  {
+    "title": "JUST IN: Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-59621753",
+    "published": "2026-12-16T17:00:22.060632+00:00"
+  },
+  {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "image": "",
+    "published": "2026-12-16T17:00:24.691402+00:00"
+  },
+  {
     "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-84266564-scaled.jpg",
     "published": "2026-12-14T17:30:17.554930+00:00"
-  },
-  {
-    "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/joe-lubin-consensys-decrypt-style-gID_7.jpg",
-    "published": "2026-12-14T17:30:19.682867+00:00"
-  },
-  {
-    "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png",
-    "published": "2026-12-14T17:30:21.707495+00:00"
-  },
-  {
-    "title": "Gemini AI is getting a Muse-like agentic makeover",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-    "image": "",
-    "published": "2026-12-14T17:30:25.283585+00:00"
   }
 ]
