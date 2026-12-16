@@ -1,5 +1,21 @@
 [
   {
+    "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-63949548",
+    "published": "2026-12-16T16:00:21.851946+00:00"
+  },
+  {
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "image": "",
+    "published": "2026-12-16T16:00:25.057028+00:00"
+  },
+  {
     "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-70107432",
     "published": "2026-12-14T16:00:24.404492+00:00"
-  },
-  {
-    "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2241877827-scaled.jpg",
-    "published": "2026-12-14T15:30:20.622588+00:00"
-  },
-  {
-    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-    "image": "",
-    "published": "2026-12-14T15:30:23.598192+00:00"
   }
 ]
