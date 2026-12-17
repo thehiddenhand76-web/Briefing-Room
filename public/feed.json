@@ -1,5 +1,13 @@
 [
   {
+    "title": "JUST IN: Singapore export growth plunges sharply in November, missing expectations by a wide margin",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+    "image": "",
+    "published": "2026-12-17T03:30:17.173965+00:00"
+  },
+  {
     "title": "JUST IN: SEC staff says certain DeFi lending activities don’t require registration",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -950,13 +958,5 @@
     "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg",
     "published": "2026-12-15T08:00:20.889310+00:00"
-  },
-  {
-    "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-buterin-scaled-e1797318205728.jpg",
-    "published": "2026-12-15T07:30:16.873412+00:00"
   }
 ]
