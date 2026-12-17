@@ -1,5 +1,21 @@
 [
   {
+    "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+    "category": "CRYPTO",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg",
+    "published": "2026-12-17T15:54:54.464073+00:00"
+  },
+  {
+    "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+    "category": "STOCKS",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-84526264",
+    "published": "2026-12-17T15:54:56.578588+00:00"
+  },
+  {
     "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
     "category": "POLITICS",
     "source": "THEBLOCK.CO",
@@ -942,21 +958,5 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
     "image": "",
     "published": "2026-12-15T17:00:20.068774+00:00"
-  },
-  {
-    "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1472939339-e1797349355177.jpg",
-    "published": "2026-12-15T16:30:17.841783+00:00"
-  },
-  {
-    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-    "category": "POLITICS",
-    "source": "THEVERGE.COM",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-    "image": "",
-    "published": "2026-12-15T16:30:21.248875+00:00"
   }
 ]
