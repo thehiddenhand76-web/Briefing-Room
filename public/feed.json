@@ -1,5 +1,37 @@
 [
   {
+    "title": "JUST IN: ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
+    "category": "MACRO",
+    "source": "MARKETWATCH.COM",
+    "link": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
+    "image": "https://images.mktw.net/im-19436329",
+    "published": "2026-12-17T15:00:28.567859+00:00"
+  },
+  {
+    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "category": "STOCKS",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "image": "",
+    "published": "2026-12-17T15:00:31.457943+00:00"
+  },
+  {
+    "title": "JUST IN: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "category": "MACRO",
+    "source": "CNBC.COM",
+    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+    "image": "",
+    "published": "2026-12-17T15:00:33.503397+00:00"
+  },
+  {
+    "title": "JUST IN: Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "category": "POLITICS",
+    "source": "THEVERGE.COM",
+    "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "image": "",
+    "published": "2026-12-17T15:00:35.733396+00:00"
+  },
+  {
     "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -926,37 +958,5 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
     "image": "",
     "published": "2026-12-15T16:30:23.272680+00:00"
-  },
-  {
-    "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
-    "category": "STOCKS",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249757135-scaled.jpg",
-    "published": "2026-12-15T16:00:19.692498+00:00"
-  },
-  {
-    "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/06/ledger-nano-s-plus-decrypt-style-gID_7.jpg",
-    "published": "2026-12-15T16:00:21.905876+00:00"
-  },
-  {
-    "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-13157859",
-    "published": "2026-12-15T16:00:24.145126+00:00"
-  },
-  {
-    "title": "JUST IN: Bank of England keeps £40 billion cap in final UK stablecoin framework",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287611511-scaled.jpg",
-    "published": "2026-12-15T15:30:22.289247+00:00"
   }
 ]
