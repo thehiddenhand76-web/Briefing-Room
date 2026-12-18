@@ -1,5 +1,13 @@
 [
   {
+    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg",
+    "published": "2026-12-18T10:00:29.121363+00:00"
+  },
+  {
     "title": "JUST IN: FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -950,13 +958,5 @@
     "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg",
     "published": "2026-12-16T13:30:20.332825+00:00"
-  },
-  {
-    "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg",
-    "published": "2026-12-16T13:30:22.486280+00:00"
   }
 ]
