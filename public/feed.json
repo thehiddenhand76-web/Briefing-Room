@@ -1,5 +1,29 @@
 [
   {
+    "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+    "category": "CRYPTO",
+    "source": "THEBLOCK.CO",
+    "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-958403854-scaled.jpg",
+    "published": "2026-12-18T11:00:41.542920+00:00"
+  },
+  {
+    "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+    "category": "STOCKS",
+    "source": "DECRYPT.CO",
+    "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+    "image": "https://cdn.decrypt.co/wp-content/uploads/2026/11/alice-huang-decrypt-style-gID_7.jpg",
+    "published": "2026-12-18T11:00:44.844511+00:00"
+  },
+  {
+    "title": "Trump’s ‘final nail in the coffin?’",
+    "category": "POLITICS",
+    "source": "POLITICO.COM",
+    "link": "https://www.politico.com/video/2026/12/18/trumps-final-nail-in-the-coffin-2258434",
+    "image": "",
+    "published": "2026-12-18T11:00:48.747582+00:00"
+  },
+  {
     "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -934,29 +958,5 @@
     "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg",
     "published": "2026-12-16T14:00:20.413030+00:00"
-  },
-  {
-    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-    "category": "CRYPTO",
-    "source": "THEBLOCK.CO",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2240312575-scaled.jpg",
-    "published": "2026-12-16T14:00:22.359964+00:00"
-  },
-  {
-    "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-77159647",
-    "published": "2026-12-16T14:00:24.515466+00:00"
-  },
-  {
-    "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg",
-    "published": "2026-12-16T13:30:20.332825+00:00"
   }
 ]
