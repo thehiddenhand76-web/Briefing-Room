@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Briefing Room</title>
-  <link rel="icon" type="image/png" href="/briefing-room-logo.png" />
+  <title>Hidden's Briefing Room</title>
+  <link rel="icon" type="image/png" href="/hiddens-briefing-room-logo.jpg" />
   <style>
     :root {
       --bg: #070b14;
@@ -254,22 +254,30 @@
       text-align: center;
       grid-column: 1 / -1;
     }
+    .hero-banner { max-width: 1200px; margin: 14px auto 0; padding: 0 16px; }
+    .hero-banner img { width: 100%; max-height: 220px; object-fit: cover; object-position: center; border-radius: 14px; display: block; }
+    video.brand-logo { border-radius: 50%; object-fit: cover; }
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="/">
-        <img
-          src="/briefing-room-logo.png"
-          alt="The Briefing Room Logo"
+        <video
+          src="/hidden-hand-spinning-coin.mp4"
+          poster="/hiddens-briefing-room-logo.jpg"
           class="brand-logo"
-          width="44"
-          height="44"
-        />
+          width="52"
+          height="52"
+          autoplay
+          muted
+          loop
+          playsinline
+          aria-label="The Hidden Hand spinning coin logo"
+        ></video>
         <span class="brand-text">
-          <span class="brand-title">The Briefing Room</span>
-          <span class="brand-sub">Live Politics • Macro • Stocks • Crypto</span>
+          <span class="brand-title">Hidden's Briefing Room</span>
+          <span class="brand-sub">The Hidden Hand • Crypto • Stocks • Macro</span>
         </span>
       </a>
 
@@ -283,12 +291,12 @@
       </a>
     </div>
   </header>
+  <div class="hero-banner"><img src="/hidden-hand-banner.jpg" alt="Hidden's Briefing Room — The Hidden Hand, Cryptic Networks, Global Influence" /></div>
 
   <main class="container">
     <div class="toolbar">
       <nav class="filters" aria-label="Category filters">
         <button class="filter-btn active" data-category="ALL">ALL</button>
-        <button class="filter-btn" data-category="POLITICS">POLITICS</button>
         <button class="filter-btn" data-category="MACRO">MACRO</button>
         <button class="filter-btn" data-category="STOCKS">STOCKS</button>
         <button class="filter-btn" data-category="CRYPTO">CRYPTO</button>
@@ -310,7 +318,6 @@
 
   <script>
     const FALLBACKS = {
-      POLITICS: "/politics.jpg",
       MACRO: "/macro.jpg",
       STOCKS: "/stocks.jpg",
       CRYPTO: "/crypto.jpg"
@@ -322,7 +329,7 @@
 
     function getFallbackImage(category) {
       const key = (category || "").toUpperCase().trim();
-      return FALLBACKS[key] || "/briefing-room-logo.png";
+      return FALLBACKS[key] || "/hiddens-briefing-room-logo.jpg";
     }
 
     function resolveImageUrl(item, fallback) {
@@ -366,7 +373,7 @@
       }
       if (img.dataset.step === "1") {
         img.dataset.step = "2";
-        img.src = "/briefing-room-logo.png";
+        img.src = "/hiddens-briefing-room-logo.jpg";
         return;
       }
       img.onerror = null;

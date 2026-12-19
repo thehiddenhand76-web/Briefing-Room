@@ -20,7 +20,7 @@ X_ACCESS_TOKEN = os.getenv("X_ACCESS_TOKEN", "").strip()
 X_ACCESS_TOKEN_SECRET = os.getenv("X_ACCESS_TOKEN_SECRET", "").strip()
 
 MANUAL_POST_PATH = "manual_post.json"
-MANUAL_CATEGORIES = ("POLITICS", "MACRO", "STOCKS", "CRYPTO", "NEWS")
+MANUAL_CATEGORIES = ("MACRO", "STOCKS", "CRYPTO", "NEWS")
 
 DB_PATH = "seen_items.db"
 FEED_JSON_PATH = "public/feed.json"
@@ -42,9 +42,6 @@ FEEDS = [
     # MACRO & ECONOMY
     ("MACRO", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"),
     ("MACRO", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
-    # POLITICS & TECH / AI
-    ("POLITICS", "https://rss.politico.com/politics-news.xml"),
-    ("POLITICS", "https://www.theverge.com/rss/index.xml"),
 ]
 
 BLOCKED_PHRASES = (
@@ -73,7 +70,7 @@ HIGH_SIGNAL_KEYWORDS = (
     "nvidia", "nvda", "apple", "aapl", "tesla", "tsla", "microsoft", "msft",
     "amazon", "amzn", "meta", "google", "alphabet", "openai", "anthropic",
     "neuralink", "spacex", "ai", "ipo", "earnings", "billion", "trillion",
-    "white house", "congress", "senate", "trump", "sanctions", "oil", "gold"
+    "sanctions", "oil", "gold"
 )
 
 URGENT_TRIGGERS = (
@@ -144,8 +141,8 @@ def detect_category(title: str, default_cat: str) -> str:
         return "CRYPTO"
     if any(k in t for k in ("fed", "powell", "cpi", "inflation", "gdp", "treasury", "recession", "unemployment", "yield", "oil", "gold")):
         return "MACRO"
-    if any(k in t for k in ("white house", "senate", "congress", "trump", "election", "tariff", "sanctions", "pentagon")):
-        return "POLITICS"
+    if any(k in t for k in ("tariff", "sanctions")):
+        return "MACRO"
     if any(k in t for k in ("stock", "nasdaq", "s&p", "dow", "nvda", "nvidia", "aapl", "apple", "tsla", "tesla", "ipo", "earnings", "goldman", "jpmorgan")):
         return "STOCKS"
     return default_cat
@@ -204,7 +201,7 @@ def send_telegram(headline: str, category: str, link: str, image_url: str) -> No
     caption = (
         f"<b>{escaped_title}</b>\n\n"
         f"#{escaped_cat} • <a href=\"{escaped_link}\">Source</a>\n"
-        f"@thebriefingroom99"
+        f"Hidden's Briefing Room \u2022 @thebriefingroom99"
     )
 
     if image_url:
@@ -351,7 +348,7 @@ def handle_manual_post(conn, key_col, new_items, posted_count):
         category = "NEWS"
     link = str(manual.get("link") or SITE_URL).strip() or SITE_URL
     image_url = str(manual.get("image") or "").strip()
-    source = extract_source(link) if link != SITE_URL else "The Briefing Room"
+    source = extract_source(link) if link != SITE_URL else "Hidden's Briefing Room"
     # One shared text for both destinations: same wording, same link.
     shared_text = headline if link == SITE_URL else f"{headline}\n\n{link}"
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
@@ -402,7 +399,7 @@ def save_rss(items: list) -> None:
         raw_title = item.get("title") or ""
         raw_link = (item.get("link") or SITE_URL).strip() or SITE_URL
         raw_cat = item.get("category") or "NEWS"
-        raw_source = item.get("source") or "The Briefing Room"
+        raw_source = item.get("source") or "Hidden's Briefing Room"
 
         title = html.escape(raw_title)
         link = html.escape(raw_link)
@@ -432,9 +429,9 @@ def save_rss(items: list) -> None:
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0">\n'
         "  <channel>\n"
-        "    <title>The Briefing Room</title>\n"
+        "    <title>Hidden's Briefing Room</title>\n"
         f"    <link>{SITE_URL}</link>\n"
-        "    <description>Live Politics, Macro, Stocks &amp; Crypto Dispatches</description>\n"
+        "    <description>Live Crypto, Stocks &amp; Macro Dispatches</description>\n"
         f"    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
         + "\n".join(xml_items)
         + "\n  </channel>\n</rss>\n"
@@ -454,12 +451,12 @@ def save_feed(items: list) -> None:
 
 def main() -> None:
     conn, key_col = init_db()
-    existing_items = load_existing_feed()
+    existing_items = [i for i in load_existing_feed() if str(i.get("category") or "").upper() != "POLITICS"]
     new_items = []
     posted_count = 0
     posted_count = handle_manual_post(conn, key_col, new_items, posted_count)
 
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; TheBriefingRoomBot/1.0)"}
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; TheHiddenHandBriefingBot/1.0)"}
 
     for default_cat, feed_url in FEEDS:
         try:
