@@ -1,5 +1,13 @@
 [
   {
+    "title": "Vance faces his biggest stage yet as he weighs 2028 White House run",
+    "category": "POLITICS",
+    "source": "POLITICO.COM",
+    "link": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+    "image": "https://static.politico.com/fb/1a/2976fb0744d1b15f26a4d66058b8/vance-192-9.jpg",
+    "published": "2026-12-19T12:30:34.297911+00:00"
+  },
+  {
     "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -950,13 +958,5 @@
     "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
     "image": "",
     "published": "2026-12-17T03:30:17.173965+00:00"
-  },
-  {
-    "title": "JUST IN: SEC staff says certain DeFi lending activities don’t require registration",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
-    "published": "2026-12-17T01:00:33.654648+00:00"
   }
 ]
