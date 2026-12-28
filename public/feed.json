@@ -1,5 +1,13 @@
 [
   {
+    "title": "JUST IN: China warns of crypto mining malware targeting AI developers",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg",
+    "published": "2026-12-28T09:00:26.052425+00:00"
+  },
+  {
     "title": "JUST IN: Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
     "category": "CRYPTO",
     "source": "THEBLOCK.CO",
@@ -950,13 +958,5 @@
     "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
     "image": "https://cdn.decrypt.co/wp-content/uploads/2026/12/Jensen-Huang-decrypt-style-09-gID_7.jpg",
     "published": "2026-12-21T17:30:20.492942+00:00"
-  },
-  {
-    "title": "JUST IN: TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-    "category": "CRYPTO",
-    "source": "COINTELEGRAPH.COM",
-    "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png",
-    "published": "2026-12-21T17:00:24.712052+00:00"
   }
 ]
