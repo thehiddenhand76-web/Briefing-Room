@@ -1,5 +1,21 @@
 [
   {
+    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5W4P12K292NZBRSP8W9DG6M/michael-saylors-big-bet-institutional-investments-role-in-bitcoins-price3-1.jpg",
+    "published": "2026-12-29T22:30:23.361962+00:00"
+  },
+  {
+    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+    "category": "CRYPTO",
+    "source": "COINTELEGRAPH.COM",
+    "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
+    "published": "2026-12-29T22:30:25.342408+00:00"
+  },
+  {
     "title": "JUST IN: BitMart liquidators, founder clash over unauthorized crypto transfers",
     "category": "CRYPTO",
     "source": "COINTELEGRAPH.COM",
@@ -942,21 +958,5 @@
     "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
     "image": "https://images.mktw.net/im-30193644",
     "published": "2026-12-23T12:30:25.791269+00:00"
-  },
-  {
-    "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
-    "category": "STOCKS",
-    "source": "MARKETWATCH.COM",
-    "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
-    "image": "https://images.mktw.net/im-318466",
-    "published": "2026-12-23T12:00:26.950646+00:00"
-  },
-  {
-    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-    "category": "CRYPTO",
-    "source": "DECRYPT.CO",
-    "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-    "image": "https://cdn.decrypt.co/wp-content/uploads/2025/10/zcash-decrypt-style-03-gID_7.jpg",
-    "published": "2026-12-23T11:00:27.034967+00:00"
   }
 ]
